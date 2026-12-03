@@ -7,7 +7,7 @@ Static portfolio (EN/DE): home page, one page per case study, legal pages. No bu
 ```
 site/
 ├── index.html                  Home page (sections + CV overlay)
-├── work/{marp,konform,onset}.html   Case studies: contents with active section, reading progress, next case
+├── work/{envisia,marp,konform,onset}.html   Case studies: contents with active section, reading progress, next case
 ├── impressum.html              Legal notice (§ 5 DDG), DE + EN
 ├── datenschutz.html            Privacy policy (GDPR), DE + EN
 ├── favicon.svg
@@ -26,12 +26,15 @@ site/
     ├── docs/                   CV PDFs (EN, DE) — linked as downloads
     └── images/
         ├── hero/  about/  meta/        Portrait, OG image, touch icon
-        └── work/{konform,onset,marp}/
+        └── work/{envisia,konform,onset,marp}/
             ├── card-cover.webp         Card on the page
             ├── case-cover.webp         Cover inside the case-study overlay
-            ├── screens/                Product screens
-            └── design-system/          Design-system plates
+            ├── screens/                Product screens (envisia: wireframes W01–W19)
+            ├── design-system/          Design-system plates
+            └── before/ boards/         envisia only: brief screenshots, overview and system boards
 ```
+
+**Case order** on the home page and in the "Next case study" chain: envisia (01) → Marp (02) → Konform (03) → Onset (04) → envisia. The order of the `<li class="case">` blocks in `index.html` sets the home order; each `data-case="N"` points to `work.cases[N]` in `main.js` (envisia is `3`), so a new case is appended to the `cases` arrays and only its label says where it stands. The next-case card on each case page is a copy of the following home card (`./slug.html`, `../assets/`, ids `next-title-slug`).
 
 Case-study text lives in `work/*.html`; card and UI copy in the `COPY` object in `assets/js/main.js` (`en`, `de`). The language travels between pages as `?lang=de` / `?lang=en`; nothing is stored in the browser.
 
@@ -49,7 +52,7 @@ The text-splitting effects re-run after an EN/DE switch (`langchange` event from
 
 Menu links scroll with `motion.js`, re-measure on arrival and highlight the section in view (`aria-current`). Do not add `scroll-behavior: smooth` for the home page: ScrollTrigger needs instant programmatic scrolls.
 
-**Cache busting.** Stylesheets and scripts are linked with `?v=YYYYMMDDx` (currently `20261108c`) on all six pages. Change it on every page whenever a CSS or JS file changes, or returning visitors keep the old files.
+**Cache busting.** Stylesheets and scripts are linked with `?v=YYYYMMDDx` (currently `20261202c`) on all seven pages. Change it on every page whenever a CSS or JS file changes, or returning visitors keep the old files.
 
 **Deploy health check.** The server checks `/assets/images/hero/portrait.webp` and `/assets/fonts/Satoshi-Regular.woff2` after every release (see `deploy/server_deploy.py` in the repository). Neither is used by the redesigned home page, but both must stay in `site/`.
 

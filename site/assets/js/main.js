@@ -48,11 +48,11 @@
         "heading": "Law taught me order. Design put it to work.",
         "heading_dim": "Law taught me order.",
         "heading_strong": "Design put it to work.",
-        "sub": "Three projects, from a consumer-facing product to internal enterprise tooling.",
+        "sub": "Four projects, from a consumer-facing product to internal enterprise tooling.",
         "readCta": "Read case study",
         "cases": [
           {
-            "label": "02 / Case study",
+            "label": "03 / Case study",
             "title": "Konform — WCAG audit platform",
             "context": "Desktop web · Enterprise SaaS · AI triage",
             "outcome": "Accessibility scanners report symptoms page by page. Konform reports causes - and turns a 3,187-row backlog into 142 decisions. One row is one fix: every contrast failure traced to the same ghost button is a single change, not ninety-four. What used to be a sprint of spreadsheet work is now an afternoon of triage.",
@@ -65,7 +65,7 @@
             "csHeadStrong": "WCAG audit platform"
           },
           {
-            "label": "03 / Case study",
+            "label": "04 / Case study",
             "title": "Onset — On-call incident app",
             "context": "Mobile · DevOps · Offline-first",
             "outcome": "Acknowledging an incident has to be one action and never an accident. That contradiction shaped the whole product: readable in the dark, operable with a thumb, honest when the network drops.",
@@ -78,7 +78,7 @@
             "csHeadStrong": "On-call incident app"
           },
           {
-            "label": "01 / Case study",
+            "label": "02 / Case study",
             "title": "Marp — B2B revenue analytics",
             "context": "Responsive · B2B SaaS · Device handoff",
             "outcome": "A setup assistant that proposes metrics, segments and a first dashboard — then makes every one of them easy to reject. Configuration you edit is faster than configuration you write, and safer than configuration you inherit.",
@@ -89,6 +89,19 @@
             ],
             "csHeadDim": "Marp",
             "csHeadStrong": "B2B revenue analytics"
+          },
+          {
+            "label": "01 / Case study",
+            "title": "envisia Finder — Split view redesign",
+            "context": "Desktop web · B2B document management · Invoice approval",
+            "outcome": "One task, checking an invoice and passing it on, lived in three containers with three block orders and four save buttons. One workspace replaces them: the document stays in view, and the screen leads to what is missing instead of locking the step.",
+            "tags": [
+              "UX research",
+              "Enterprise UX",
+              "Clickable prototype"
+            ],
+            "csHeadDim": "envisia Finder",
+            "csHeadStrong": "Split view redesign"
           }
         ]
       },
@@ -223,18 +236,18 @@
       "exp": {
         "heading_dim": "My path.",
         "heading_strong": "Experience:",
-        "cv": "Download CV (PDF)",
+        "cv": "Open CV (PDF)",
         "alt": "Lebenslauf auf Deutsch (PDF)",
         "altHref": "assets/docs/Boris_Onofrei_Lebenslauf_Produktdesigner_DE.pdf",
         "altLang": "de",
         "items": {
           "horl": {
             "date": "09/2023 – now",
-            "role": "Product Designer, UX/UI & Web",
+            "role": "UX/UI Designer, Product Design & Web",
             "org": "Horl 1993 GmbH, Freiburg · promoted to mid-level in 01/2025",
             "points": [
               "Built Horl's first product design system from 0 to 1: tokens, component library and usage guidelines in Figma, adopted across web and mobile.",
-              "Led the redesign of priority e-commerce flows, delivered to WCAG 2.1 AA: +22% user engagement.",
+              "Led the redesign of priority e-commerce flows, delivered to WCAG 2.1 AA: +22% engagement rate.",
               "Owned UX flows and interface logic for the internal SAP rollout, following SAP Fiori Design Guidelines.",
               "Led Amazon brand creative across listings, A+ Content and Brand Story: +17% sales on priority SKUs."
             ]
@@ -242,10 +255,11 @@
           "freelance": {
             "date": "2023 – now",
             "role": "Freelance Product Designer",
-            "org": "Remote · Envisia, Dekozauber and B2B clients under NDA",
+            "org": "Part-time, remote · Envisia, Dekozauber and B2B clients under NDA, in the EU and US",
             "points": [
               "Envisia, a multi-tenant contract-management SaaS in production: end-to-end UX for assignment workflows, admin dashboards and role-based access.",
               "Rebuilt employee onboarding as a guided wizard, from 45 to 14 minutes, with fewer data-entry errors.",
+              "Designed, built and launched a web product from scratch (under NDA): UX/UI and front-end, with AI-assisted development in Claude Code.",
               "Took concepts to working prototypes in days with Claude Code, Lovable and Figma Make."
             ]
           },
@@ -324,11 +338,11 @@
         "heading": "Jura lehrte mich Ordnung. Design setzt sie ein.",
         "heading_dim": "Jura lehrte mich Ordnung.",
         "heading_strong": "Design setzt sie ein.",
-        "sub": "Drei Projekte — von einem Endkundenprodukt bis zu internen Enterprise-Tools.",
+        "sub": "Vier Projekte — von einem Endkundenprodukt bis zu internen Enterprise-Tools.",
         "readCta": "Case Study lesen",
         "cases": [
           {
-            "label": "02 / Case study",
+            "label": "03 / Case study",
             "title": "Konform — WCAG-Audit-Plattform",
             "context": "Desktop-Web · Enterprise-SaaS · KI-Triage",
             "outcome": "Barrierefreiheits-Scanner melden Symptome Seite für Seite. Konform meldet Ursachen — und macht aus einem Backlog mit 3.187 Zeilen 142 Entscheidungen. Eine Zeile ist ein Fix: Jeder Kontrastfehler, der auf denselben Ghost-Button zurückgeht, ist eine einzige Änderung statt vierundneunzig. Aus einem Sprint voller Tabellenarbeit wird ein Nachmittag Triage.",
@@ -341,7 +355,7 @@
             "csHeadStrong": "WCAG audit platform"
           },
           {
-            "label": "03 / Case study",
+            "label": "04 / Case study",
             "title": "Onset — On-call incident app",
             "context": "Mobile · DevOps · Offline-first",
             "outcome": "Acknowledging an incident has to be one action and never an accident. That contradiction shaped the whole product: readable in the dark, operable with a thumb, honest when the network drops.",
@@ -354,7 +368,7 @@
             "csHeadStrong": "On-call incident app"
           },
           {
-            "label": "01 / Case study",
+            "label": "02 / Case study",
             "title": "Marp — B2B revenue analytics",
             "context": "Responsive · B2B SaaS · Device handoff",
             "outcome": "A setup assistant that proposes metrics, segments and a first dashboard — then makes every one of them easy to reject. Configuration you edit is faster than configuration you write, and safer than configuration you inherit.",
@@ -365,6 +379,19 @@
             ],
             "csHeadDim": "Marp",
             "csHeadStrong": "B2B revenue analytics"
+          },
+          {
+            "label": "01 / Case study",
+            "title": "envisia Finder — Redesign der Split-Ansicht",
+            "context": "Desktop-Web · B2B-Dokumentenmanagement · Rechnungsfreigabe",
+            "outcome": "Eine Aufgabe, eine Rechnung prüfen und weitergeben, lebte in drei Containern mit drei Blockreihenfolgen und vier Speichern-Buttons. Ein Arbeitsbereich ersetzt sie: Das Dokument bleibt im Blick, und der Bildschirm führt zum fehlenden Feld, statt den Schritt zu sperren.",
+            "tags": [
+              "UX-Research",
+              "Enterprise-UX",
+              "Klickbarer Prototyp"
+            ],
+            "csHeadDim": "envisia Finder",
+            "csHeadStrong": "Split view redesign"
           }
         ]
       },
@@ -499,18 +526,18 @@
       "exp": {
         "heading_dim": "Mein Werdegang.",
         "heading_strong": "Erfahrung:",
-        "cv": "Lebenslauf herunterladen (PDF)",
+        "cv": "Lebenslauf öffnen (PDF)",
         "alt": "CV in English (PDF)",
         "altHref": "assets/docs/Boris_Onofrei_CV_ProductDesigner_EN.pdf",
         "altLang": "en",
         "items": {
           "horl": {
             "date": "09/2023 – heute",
-            "role": "Product Designer, UX/UI & Web",
+            "role": "UX/UI Designer, Produktdesign & Web",
             "org": "Horl 1993 GmbH, Freiburg · Beförderung auf Mid-Level 01/2025",
             "points": [
               "Erstes Produktdesignsystem von Horl von 0 auf 1 aufgebaut: Design-Tokens, Komponentenbibliothek und Nutzungsrichtlinien in Figma, übernommen in Web und Mobile.",
-              "Leitung des Redesigns priorisierter E-Commerce-Flows, barrierefrei nach WCAG 2.1 AA: +22 % Nutzerinteraktion.",
+              "Leitung des Redesigns priorisierter E-Commerce-Flows, barrierefrei nach WCAG 2.1 AA: +22 % Engagement-Rate.",
               "Verantwortung für UX-Flows und Interface-Logik der internen SAP-Einführung nach SAP Fiori Design Guidelines.",
               "Leitung des Amazon-Markencreatives mit Listings, A+ Content und Brand Story: +17 % Umsatz bei priorisierten SKUs."
             ]
@@ -518,10 +545,11 @@
           "freelance": {
             "date": "2023 – heute",
             "role": "Freiberuflicher Product Designer",
-            "org": "Remote · Envisia, Dekozauber und B2B-Kunden unter NDA",
+            "org": "Teilzeit, remote · Envisia, Dekozauber und B2B-Kunden unter NDA, in der EU und den USA",
             "points": [
               "Envisia, ein Multi-Tenant-SaaS für Vertragsmanagement im Produktivbetrieb: End-to-End-UX für Zuweisungs-Workflows, Admin-Dashboards und rollenbasierten Zugriff.",
               "Mitarbeiter-Onboarding als geführten Wizard neu gestaltet: von 45 auf 14 Minuten, mit weniger Eingabefehlern.",
+              "Webprodukt von Grund auf konzipiert, entwickelt und gelauncht (NDA): UX/UI-Design und Frontend-Umsetzung mit KI-gestützter Entwicklung in Claude Code.",
               "Vom Konzept zum funktionsfähigen Prototyp in Tagen, mit Claude Code, Lovable und Figma Make."
             ]
           },

@@ -29,7 +29,7 @@
 
 <link rel="preload" href="./assets/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
 
-<link rel="stylesheet" href="./assets/css/site.css?v=20261108c">
+<link rel="stylesheet" href="./assets/css/site.css?v=20261202c">
 <script>
   /* motion.js removes the safety net once it runs; without it everything stays visible */
   document.documentElement.classList.add('js');
@@ -63,7 +63,7 @@
       <button type="button" id="lang-de" data-lang="de" aria-pressed="false">DE</button>
     </div>
 
-    <a id="cv-link" class="btn btn--blue btn--sm nav__cv" href="./assets/docs/Boris_Onofrei_CV_ProductDesigner_EN.pdf" download data-i18n="nav.cv" data-i18n-href="nav.cvHref">CV (PDF)</a>
+    <a id="cv-link" class="btn btn--blue btn--sm nav__cv" href="./assets/docs/Boris_Onofrei_CV_ProductDesigner_EN.pdf" target="_blank" rel="noopener" data-i18n="nav.cv" data-i18n-href="nav.cvHref">CV (PDF)</a>
 
     <button type="button" id="menu-button" class="nav__menu" aria-controls="menu-panel" aria-expanded="false" data-i18n-aria="a11y.menu" aria-label="Menu">
       <!-- Font Awesome Free 7.3.1, Solid: bars -->
@@ -139,7 +139,7 @@
   </div>
 
   <!-- ============================================================
-       02 — SELECTED WORK: three cases in normal flow, one per screen
+       02 — SELECTED WORK: four cases in normal flow, one per screen
        ============================================================ -->
   <section id="work" class="work" aria-labelledby="work-heading">
     <div class="container work__intro">
@@ -147,15 +147,46 @@
         <span class="dim" data-i18n="work.heading_dim" data-split>Law taught me order.</span>
         <span data-i18n="work.heading_strong" data-split>Design put it to work.</span>
       </h2>
-      <p class="lead work__sub" data-i18n="work.sub" data-reveal>Three projects, from a consumer-facing product to internal enterprise tooling.</p>
+      <p class="lead work__sub" data-i18n="work.sub" data-reveal>Four projects, from a consumer-facing product to internal enterprise tooling.</p>
     </div>
 
     <ol class="cases" role="list">
       <li class="case">
+        <article class="work-card case__frame" data-case="3">
+          <i class="pc pc--tl"></i><i class="pc pc--tr"></i><i class="pc pc--bl"></i><i class="pc pc--br"></i>
+          <div class="case__text">
+            <p class="case__label" data-i18n="work.cases.3.label">01 / Case study</p>
+            <h3 class="case__title" id="case-title-envisia">
+              <span data-i18n="work.cases.3.csHeadDim">envisia Finder</span>
+              <span class="dim" data-i18n="work.cases.3.csHeadStrong">Split view redesign</span>
+            </h3>
+            <p class="case__context" data-i18n="work.cases.3.context">Desktop web · B2B document management · Invoice approval</p>
+            <p class="case__outcome" data-i18n="work.cases.3.outcome">One task, checking an invoice and passing it on, lived in three containers with three block orders and four save buttons. One workspace replaces them: the document stays in view, and the screen leads to what is missing instead of locking the step.</p>
+            <ul class="case__tags" role="list">
+              <li class="tag" data-i18n="work.cases.3.tags.0">UX research</li>
+              <li class="tag" data-i18n="work.cases.3.tags.1">Enterprise UX</li>
+              <li class="tag" data-i18n="work.cases.3.tags.2">Clickable prototype</li>
+            </ul>
+            <a href="./work/envisia.html" data-page-link class="work-card__link cta-bar" aria-describedby="case-title-envisia">
+              <span class="cta-bar__label" data-i18n="work.readCta">Read case study</span>
+              <span class="cta-bar__arrow" aria-hidden="true">
+                <!-- Font Awesome Free 7.3.1, Solid: arrow-right -->
+                <svg class="icon" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M566.6 342.6C579.1 330.1 579.1 309.8 566.6 297.3L406.6 137.3C394.1 124.8 373.8 124.8 361.3 137.3C348.8 149.8 348.8 170.1 361.3 182.6L466.7 288L96 288C78.3 288 64 302.3 64 320C64 337.7 78.3 352 96 352L466.7 352L361.3 457.4C348.8 469.9 348.8 490.2 361.3 502.7C373.8 515.2 394.1 515.2 406.6 502.7L566.6 342.7z"></path></svg>
+              </span>
+            </a>
+          </div>
+          <div class="case__media">
+            <div class="case__shot">
+              <img src="./assets/images/work/envisia/card-cover.webp" width="2400" height="1706" alt="The envisia Finder workspace on a laptop in front of dark olive ribbed panels; the marked required field with its suggestions and the approval message with undo pop out of the screen." loading="lazy" decoding="async">
+            </div>
+          </div>
+        </article>
+      </li>
+      <li class="case">
         <article class="work-card case__frame" data-case="2">
           <i class="pc pc--tl"></i><i class="pc pc--tr"></i><i class="pc pc--bl"></i><i class="pc pc--br"></i>
           <div class="case__text">
-            <p class="case__label" data-i18n="work.cases.2.label">01 / Case study</p>
+            <p class="case__label" data-i18n="work.cases.2.label">02 / Case study</p>
             <h3 class="case__title" id="case-title-marp">
               <span data-i18n="work.cases.2.csHeadDim">Marp</span>
               <span class="dim" data-i18n="work.cases.2.csHeadStrong">B2B revenue analytics</span>
@@ -186,7 +217,7 @@
         <article class="work-card case__frame" data-case="0">
           <i class="pc pc--tl"></i><i class="pc pc--tr"></i><i class="pc pc--bl"></i><i class="pc pc--br"></i>
           <div class="case__text">
-            <p class="case__label" data-i18n="work.cases.0.label">02 / Case study</p>
+            <p class="case__label" data-i18n="work.cases.0.label">03 / Case study</p>
             <h3 class="case__title" id="case-title-konform">
               <span data-i18n="work.cases.0.csHeadDim">Konform</span>
               <span class="dim" data-i18n="work.cases.0.csHeadStrong">WCAG audit platform</span>
@@ -217,7 +248,7 @@
         <article class="work-card case__frame" data-case="1">
           <i class="pc pc--tl"></i><i class="pc pc--tr"></i><i class="pc pc--bl"></i><i class="pc pc--br"></i>
           <div class="case__text">
-            <p class="case__label" data-i18n="work.cases.1.label">03 / Case study</p>
+            <p class="case__label" data-i18n="work.cases.1.label">04 / Case study</p>
             <h3 class="case__title" id="case-title-onset">
               <span data-i18n="work.cases.1.csHeadDim">Onset</span>
               <span class="dim" data-i18n="work.cases.1.csHeadStrong">On-call incident app</span>
@@ -459,7 +490,7 @@
   </section>
 
   <!-- ============================================================
-       06 — EXPERIENCE: white block, CV downloads, document stack
+       06 — EXPERIENCE: white block, CV links (open in a new tab), document stack
        ============================================================ -->
   <section id="experience" class="exp" aria-labelledby="exp-heading">
     <div class="container exp__top">
@@ -469,15 +500,15 @@
           <span data-i18n="exp.heading_strong" data-split>Experience:</span>
         </h2>
         <div class="exp__ctas" data-reveal>
-          <a href="./assets/docs/Boris_Onofrei_CV_ProductDesigner_EN.pdf" download data-i18n-href="nav.cvHref" class="btn btn--blue">
-            <span data-i18n="exp.cv">Download CV (PDF)</span>
-            <!-- Font Awesome Free 7.3.1, Solid: download -->
-            <svg class="icon" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M352 96C352 78.3 337.7 64 320 64C302.3 64 288 78.3 288 96L288 306.7L246.6 265.3C234.1 252.8 213.8 252.8 201.3 265.3C188.8 277.8 188.8 298.1 201.3 310.6L297.3 406.6C309.8 419.1 330.1 419.1 342.6 406.6L438.6 310.6C451.1 298.1 451.1 277.8 438.6 265.3C426.1 252.8 405.8 252.8 393.3 265.3L352 306.7L352 96zM160 384C124.7 384 96 412.7 96 448L96 480C96 515.3 124.7 544 160 544L480 544C515.3 544 544 515.3 544 480L544 448C544 412.7 515.3 384 480 384L433.1 384L376.5 440.6C345.3 471.8 294.6 471.8 263.4 440.6L206.9 384L160 384zM464 440C477.3 440 488 450.7 488 464C488 477.3 477.3 488 464 488C450.7 488 440 477.3 440 464C440 450.7 450.7 440 464 440z"></path></svg>
+          <a href="./assets/docs/Boris_Onofrei_CV_ProductDesigner_EN.pdf" target="_blank" rel="noopener" data-i18n-href="nav.cvHref" class="btn btn--blue">
+            <span data-i18n="exp.cv">Open CV (PDF)</span>
+            <!-- Font Awesome Free 7.3.1, Regular: file-lines -->
+            <svg class="icon" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M192 112L304 112L304 200C304 239.8 336.2 272 376 272L464 272L464 512C464 520.8 456.8 528 448 528L192 528C183.2 528 176 520.8 176 512L176 128C176 119.2 183.2 112 192 112zM352 131.9L444.1 224L376 224C362.7 224 352 213.3 352 200L352 131.9zM192 64C156.7 64 128 92.7 128 128L128 512C128 547.3 156.7 576 192 576L448 576C483.3 576 512 547.3 512 512L512 250.5C512 233.5 505.3 217.2 493.3 205.2L370.7 82.7C358.7 70.7 342.5 64 325.5 64L192 64zM248 320C234.7 320 224 330.7 224 344C224 357.3 234.7 368 248 368L392 368C405.3 368 416 357.3 416 344C416 330.7 405.3 320 392 320L248 320zM248 416C234.7 416 224 426.7 224 440C224 453.3 234.7 464 248 464L392 464C405.3 464 416 453.3 416 440C416 426.7 405.3 416 392 416L248 416z"></path></svg>
           </a>
-          <a href="./assets/docs/Boris_Onofrei_Lebenslauf_Produktdesigner_DE.pdf" download lang="de" data-i18n-href="exp.altHref" data-i18n-lang="exp.altLang" class="btn btn--black">
+          <a href="./assets/docs/Boris_Onofrei_Lebenslauf_Produktdesigner_DE.pdf" target="_blank" rel="noopener" lang="de" data-i18n-href="exp.altHref" data-i18n-lang="exp.altLang" class="btn btn--black">
             <span data-i18n="exp.alt">Lebenslauf auf Deutsch (PDF)</span>
-            <!-- Font Awesome Free 7.3.1, Solid: download -->
-            <svg class="icon" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M352 96C352 78.3 337.7 64 320 64C302.3 64 288 78.3 288 96L288 306.7L246.6 265.3C234.1 252.8 213.8 252.8 201.3 265.3C188.8 277.8 188.8 298.1 201.3 310.6L297.3 406.6C309.8 419.1 330.1 419.1 342.6 406.6L438.6 310.6C451.1 298.1 451.1 277.8 438.6 265.3C426.1 252.8 405.8 252.8 393.3 265.3L352 306.7L352 96zM160 384C124.7 384 96 412.7 96 448L96 480C96 515.3 124.7 544 160 544L480 544C515.3 544 544 515.3 544 480L544 448C544 412.7 515.3 384 480 384L433.1 384L376.5 440.6C345.3 471.8 294.6 471.8 263.4 440.6L206.9 384L160 384zM464 440C477.3 440 488 450.7 488 464C488 477.3 477.3 488 464 488C450.7 488 440 477.3 440 464C440 450.7 450.7 440 464 440z"></path></svg>
+            <!-- Font Awesome Free 7.3.1, Regular: file-lines -->
+            <svg class="icon" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M192 112L304 112L304 200C304 239.8 336.2 272 376 272L464 272L464 512C464 520.8 456.8 528 448 528L192 528C183.2 528 176 520.8 176 512L176 128C176 119.2 183.2 112 192 112zM352 131.9L444.1 224L376 224C362.7 224 352 213.3 352 200L352 131.9zM192 64C156.7 64 128 92.7 128 128L128 512C128 547.3 156.7 576 192 576L448 576C483.3 576 512 547.3 512 512L512 250.5C512 233.5 505.3 217.2 493.3 205.2L370.7 82.7C358.7 70.7 342.5 64 325.5 64L192 64zM248 320C234.7 320 224 330.7 224 344C224 357.3 234.7 368 248 368L392 368C405.3 368 416 357.3 416 344C416 330.7 405.3 320 392 320L248 320zM248 416C234.7 416 224 426.7 224 440C224 453.3 234.7 464 248 464L392 464C405.3 464 416 453.3 416 440C416 426.7 405.3 416 392 416L248 416z"></path></svg>
           </a>
         </div>
       </div>
@@ -488,7 +519,7 @@
       <li class="exp-row" data-reveal>
         <p class="exp-row__date" data-i18n="exp.items.horl.date">09/2023 – now</p>
         <div>
-          <h3 class="exp-row__role" data-i18n="exp.items.horl.role">Product Designer, UX/UI &amp; Web</h3>
+          <h3 class="exp-row__role" data-i18n="exp.items.horl.role">UX/UI Designer, Product Design &amp; Web</h3>
           <p class="exp-row__org" data-i18n="exp.items.horl.org">Horl 1993 GmbH, Freiburg · promoted to mid-level in 01/2025</p>
         </div>
         <ul class="exp-row__points" role="list" data-i18n-list="exp.items.horl.points"></ul>
@@ -497,7 +528,7 @@
         <p class="exp-row__date" data-i18n="exp.items.freelance.date">2023 – now</p>
         <div>
           <h3 class="exp-row__role" data-i18n="exp.items.freelance.role">Freelance Product Designer</h3>
-          <p class="exp-row__org" data-i18n="exp.items.freelance.org">Remote · Envisia, Dekozauber and B2B clients under NDA</p>
+          <p class="exp-row__org" data-i18n="exp.items.freelance.org">Part-time, remote · Envisia, Dekozauber and B2B clients under NDA, in the EU and US</p>
         </div>
         <ul class="exp-row__points" role="list" data-i18n-list="exp.items.freelance.points"></ul>
       </li>
@@ -580,7 +611,7 @@
 </footer>
 
 <!-- ============================================================
-     OVERLAY — CV (white sheet, language-matched, PDF downloads)
+     OVERLAY — CV (white sheet, language-matched, PDF links)
      ============================================================ -->
 <div id="cv-overlay" class="overlay fixed inset-0 z-50" hidden>
   <div class="overlay__backdrop absolute inset-0" data-cv-close></div>
@@ -591,8 +622,8 @@
       <div id="cv-head" class="cv-head sticky top-0 z-10 flex items-start justify-between gap-4 bg-white px-gut lg:px-gut-lg">
         <div class="min-w-0">
           <h2 id="cv-overlay-title" class="cv-head__name font-display font-extrabold uppercase tracking-display text-ink">Boris Onofrei</h2>
-          <p class="cv-head__role mt-2 text-graphite" data-cv-lang="en">Product Designer / UX Designer · UX/UI · Design Systems · Enterprise &amp; E-Commerce</p>
-          <p class="cv-head__role mt-2 text-graphite" data-cv-lang="de" hidden>Product Designer / UX Designer · UX/UI · Designsysteme · Enterprise &amp; E-Commerce</p>
+          <p class="cv-head__role mt-2 text-graphite" data-cv-lang="en">Product Designer / UX/UI Designer · Design Systems · Enterprise &amp; B2B SaaS · E-Commerce</p>
+          <p class="cv-head__role mt-2 text-graphite" data-cv-lang="de" hidden>Product Designer / UX/UI Designer · Designsysteme · Enterprise &amp; B2B-SaaS · E-Commerce</p>
         </div>
         <button type="button" id="cv-close"
                 class="nav-link -mr-2 mt-1 inline-flex h-11 w-11 shrink-0 items-center justify-center text-ink"
@@ -607,33 +638,34 @@
         <!-- ENGLISH -->
         <div data-cv-lang="en">
           <p class="text-s15 text-graphite">Freiburg, Germany · +49 160 95314627 · boris.onofrei.design@gmail.com · <a href="https://www.linkedin.com/in/boris-onofrei/" target="_blank" rel="noopener" class="text-accent">linkedin.com/in/boris-onofrei</a></p>
-          <p class="mt-1 text-s15 text-graphite">Authorized to work in Germany · Open to on-site, hybrid and remote (EU) · Open to relocation</p>
+          <p class="mt-1 text-s15 text-graphite">Authorized to work in Germany · Open to on-site, hybrid and remote roles across the EU · Open to relocation</p>
 
           <h3 class="label mt-12 border-t border-mist pt-4 text-graphite">Profile</h3>
-          <p class="mt-4 max-w-measure text-s17 text-graphite">Product Designer (UX/UI) with 3+ years designing B2B SaaS, enterprise and e-commerce products end to end — from product discovery and user research to shipped interface. Built a company-wide design system from 0-to-1, own research-to-ship cycles, and deliver accessible interfaces to WCAG 2.1 AA. Enterprise experience includes UX for an internal SAP rollout following SAP Fiori Design Guidelines. Law degree adds structured analytical method and working fluency with GDPR and accessibility regulation.</p>
+          <p class="mt-4 max-w-measure text-s17 text-graphite">Product Designer who makes complex B2B software clear, consistent and compliant. 3+ years designing enterprise, B2B SaaS and e-commerce products end to end — from product discovery and user research to shipped interface. Built a company-wide design system from scratch, designed UX for an internal SAP rollout following SAP Fiori Design Guidelines, and deliver interfaces to WCAG 2.1 AA. Hands-on with front-end code (HTML, CSS, Tailwind, React) and AI-assisted development with Claude Code; took a web product from zero to launch. A law degree adds structured thinking and fluency in GDPR and accessibility regulation.</p>
 
           <h3 class="label mt-12 border-t border-mist pt-4 text-graphite">Professional experience</h3>
 
           <div class="mt-6">
-            <p class="text-s17 font-bold text-ink">Product Designer — UX/UI &amp; Web · Horl 1993 GmbH, Freiburg, Germany · Sep 2023 – Present</p>
-            <p class="mt-2 max-w-measure text-s15 text-graphite">Contract title: Graphic Designer. Promoted from junior to mid-level (Jan 2025); one of two digital designers in a four-person team.</p>
+            <p class="text-s17 font-bold text-ink">UX/UI Designer — Product Design &amp; Web · Horl 1993 GmbH, Freiburg, Germany · Sep 2023 – Present</p>
+            <p class="mt-2 max-w-measure text-s15 text-graphite">Promoted to mid-level in Jan 2025. One of two digital designers in a team of four: web, e-commerce, internal tools.</p>
             <ul class="mt-4 flex max-w-measure list-disc flex-col gap-3 pl-5 text-s17 text-graphite">
-              <li>Designed and shipped Horl’s first product design system from 0-to-1 — design tokens, component library and usage guidelines in Figma — adopted across web and mobile by design and engineering.</li>
-              <li>Led the end-to-end redesign of priority e-commerce flows: +22% user engagement (Google Analytics 4).</li>
-              <li>Owned UX flows and interface logic for the internal SAP rollout, applying SAP Fiori Design Guidelines and aligning operations stakeholders with engineering across complex approval workflows.</li>
-              <li>Ran 15+ usability tests and 10+ user interviews (think-aloud, card sorting, heuristic evaluation) in Maze and Hotjar; converted findings into shipped information architecture and navigation changes.</li>
-              <li>Delivered redesigned flows to WCAG 2.1 AA — colour contrast, focus order, keyboard navigation, semantic structure — in line with EAA/BFSG requirements.</li>
+              <li>Designed and shipped Horl’s first product design system from 0 to 1 — design tokens, component library and usage guidelines in Figma — adopted across web and mobile by design and engineering.</li>
+              <li>Owned UX flows and interface logic for the internal SAP rollout, applying SAP Fiori Design Guidelines to complex approval workflows and aligning operations stakeholders with engineering.</li>
+              <li>Led the end-to-end redesign of priority e-commerce flows: +22% engagement rate (Google Analytics 4).</li>
+              <li>Ran 15+ usability tests and 10+ user interviews (think-aloud, card sorting, heuristic evaluation) in Maze and Hotjar; turned findings into shipped information architecture and navigation changes.</li>
+              <li>Delivered redesigned flows to WCAG 2.1 AA — color contrast, focus order, keyboard navigation, semantic structure — in line with EAA/BFSG requirements.</li>
+              <li>Built interactive prototypes in Figma and Framer; tightened developer handoff with token-based specs and documented component states.</li>
               <li>Led Amazon brand creative (listings, A+ Content, Brand Story): +17% sales across priority SKUs (Amazon Brand Analytics).</li>
-              <li>Built interactive prototypes in Figma and Framer; tightened developer handoff through token-based specs and documented component states.</li>
             </ul>
           </div>
 
           <div class="mt-10">
-            <p class="text-s17 font-bold text-ink">Freelance Product Designer · Remote · 2023 – Present</p>
-            <p class="mt-2 max-w-measure text-s15 text-graphite">Selected clients: Envisia (B2B telecom SaaS), Dekozauber by Pierre Kublik, further B2B clients under NDA.</p>
+            <p class="text-s17 font-bold text-ink">Freelance Product Designer (part-time, alongside full-time role) · Remote · 2023 – Present</p>
+            <p class="mt-2 max-w-measure text-s15 text-graphite">Clients in the EU and US, including Envisia (B2B telecom SaaS), Dekozauber by Pierre Kublik and further B2B clients under NDA.</p>
             <ul class="mt-4 flex max-w-measure list-disc flex-col gap-3 pl-5 text-s17 text-graphite">
               <li>Envisia — multi-tenant B2B contract-management SaaS in production: owned end-to-end UX for contract-assignment workflows, admin dashboards and role-based access; Tailwind design tokens, component-driven design, WCAG 2.1 AA, GDPR-compliant.</li>
-              <li>Rebuilt employee onboarding as a guided wizard, cutting the flow from 45 to 14 minutes (−68%); reduced data-entry errors through centralised validation and progressive disclosure.</li>
+              <li>Rebuilt employee onboarding as a guided wizard, cutting the flow from 45 to 14 minutes (−68%); reduced data-entry errors through centralized validation and progressive disclosure.</li>
+              <li>Designed, built and launched a web product from scratch (under NDA): UX/UI design and front-end implementation with AI-assisted development in Claude Code.</li>
               <li>Designed B2B SaaS interfaces for further NDA clients — admin dashboards, multi-step workflows, role-based access patterns.</li>
               <li>Used AI-assisted tooling (Claude Code, Lovable, Figma Make) to take concepts to working prototypes in days instead of weeks.</li>
             </ul>
@@ -643,20 +675,20 @@
             <p class="text-s17 font-bold text-ink">Design Intern · Eurobrands Group, Cologne, Germany · Jan 2023 – Sep 2023</p>
             <ul class="mt-4 flex max-w-measure list-disc flex-col gap-3 pl-5 text-s17 text-graphite">
               <li>Ran UX research (user surveys, competitive analysis) to inform landing page and campaign design.</li>
-              <li>Designed landing pages on cognitive-psychology and UCD principles, lifting engagement across paid acquisition; produced creative for Meta campaigns and improved CRM interface usability for internal teams.</li>
+              <li>Designed landing pages on cognitive-psychology and user-centered design principles, lifting engagement across paid acquisition; produced creative for Meta campaigns and improved CRM interface usability for internal teams.</li>
             </ul>
           </div>
 
           <h3 class="label mt-12 border-t border-mist pt-4 text-graphite">Skills</h3>
           <dl class="mt-6 flex flex-col gap-5">
-            <div><dt class="text-s17 font-bold text-ink">UX/UI &amp; Research</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">User experience (UX) design, user interface (UI) design, visual design, product discovery, user-centred design (UCD), design thinking, user research, user interviews, usability testing, heuristic evaluation, card sorting, A/B testing, user journey mapping, personas, wireframing, information architecture, interaction design, user flows, prototyping, responsive and mobile-first design</dd></div>
+            <div><dt class="text-s17 font-bold text-ink">Product &amp; UX</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">User experience (UX) design, user interface (UI) design, product discovery, user-centered design (UCD), user research, user interviews, usability testing, heuristic evaluation, card sorting, A/B testing, journey mapping, information architecture, user flows, wireframing, prototyping, interaction design, responsive and mobile-first design, ISO 9241-110</dd></div>
             <div><dt class="text-s17 font-bold text-ink">Design Systems</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">Design tokens, component libraries, atomic design, Figma Variables and Auto Layout, design system documentation, UI governance, design-to-code handoff</dd></div>
-            <div><dt class="text-s17 font-bold text-ink">Accessibility</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">WCAG 2.1 / 2.2 AA, European Accessibility Act (EAA), BFSG, accessibility audits, keyboard navigation, focus management, screen-reader-ready semantics</dd></div>
             <div><dt class="text-s17 font-bold text-ink">Enterprise &amp; B2B</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">SAP Fiori Design Guidelines, ERP and internal-tool UX, admin dashboards, multi-tenant SaaS, role-based access control (RBAC), complex approval workflows</dd></div>
+            <div><dt class="text-s17 font-bold text-ink">Accessibility</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">WCAG 2.1 / 2.2 AA, European Accessibility Act (EAA), BFSG, accessibility audits, keyboard navigation, focus management, screen-reader-ready semantics</dd></div>
+            <div><dt class="text-s17 font-bold text-ink">Front-End &amp; AI</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">HTML, CSS, Tailwind CSS, React component structure, Git basics; Claude Code, Claude Design, Figma Make, Lovable, prompt-driven prototyping</dd></div>
+            <div><dt class="text-s17 font-bold text-ink">Tools</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">Figma, Framer, Adobe Creative Cloud (Photoshop, Illustrator, InDesign), Jira, Miro, Notion</dd></div>
             <div><dt class="text-s17 font-bold text-ink">E-Commerce</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">Conversion-oriented redesign, product-detail and checkout flows, Amazon A+ Content and Brand Story</dd></div>
-            <div><dt class="text-s17 font-bold text-ink">Tools &amp; Front-End</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">Figma, Framer, Adobe Creative Cloud (Photoshop, Illustrator, InDesign), HTML, CSS, Tailwind CSS, working knowledge of React component structure, Git basics</dd></div>
-            <div><dt class="text-s17 font-bold text-ink">AI-Assisted Design</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">Claude Code, Claude Design, Figma Make, Lovable; prompt-driven prototyping</dd></div>
-            <div><dt class="text-s17 font-bold text-ink">Analytics &amp; Ways of Working</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">Google Analytics 4, Hotjar, Maze; Jira, Miro, Notion, Agile / Scrum, cross-functional collaboration, stakeholder management, design critique, workshop facilitation</dd></div>
+            <div><dt class="text-s17 font-bold text-ink">Analytics &amp; Ways of Working</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">Google Analytics 4, Matomo, Hotjar, Maze, Optimizely; Agile / Scrum, cross-functional collaboration, stakeholder management, design critique, workshop facilitation</dd></div>
           </dl>
 
           <h3 class="label mt-12 border-t border-mist pt-4 text-graphite">Languages</h3>
@@ -672,32 +704,33 @@
           <p class="mt-1 text-s15 text-graphite">Uneingeschränkte Arbeitserlaubnis in Deutschland · Vor Ort, hybrid und remote (EU) · Umzugsbereit</p>
 
           <h3 class="label mt-12 border-t border-mist pt-4 text-graphite">Profil</h3>
-          <p class="mt-4 max-w-measure text-s17 text-graphite">Product Designer (UX/UI) mit über 3 Jahren Erfahrung in der End-to-End-Gestaltung von Produkten für B2B-SaaS, Enterprise und E-Commerce — von Product Discovery und Nutzerforschung bis zur ausgelieferten Oberfläche. Aufbau eines unternehmensweiten Designsystems von 0 auf 1, Verantwortung für Research-to-Ship-Zyklen, barrierefreie Umsetzung nach WCAG 2.1 AA. Erfahrung im Enterprise-Umfeld: UX für eine interne SAP-Einführung nach SAP Fiori Design Guidelines. Juristischer Hintergrund: strukturierte Methodik und sichere Anwendung von DSGVO- und Barrierefreiheitsvorgaben.</p>
+          <p class="mt-4 max-w-measure text-s17 text-graphite">Product Designer (UX/UI) mit Schwerpunkt auf komplexer B2B-Software: klar, konsistent und regelkonform. Über 3 Jahre End-to-End-Gestaltung von Enterprise-, B2B-SaaS- und E-Commerce-Produkten — von Product Discovery und Nutzerforschung bis zur ausgelieferten Oberfläche. Aufbau eines unternehmensweiten Designsystems von Grund auf, UX für die interne SAP-Einführung nach SAP Fiori Design Guidelines, barrierefreie Umsetzung nach WCAG 2.1 AA. Sicher im Frontend-Code (HTML, CSS, Tailwind, React) und in KI-gestützter Entwicklung mit Claude Code — inklusive eines Webprodukts von null bis zum Launch. Juristischer Hintergrund: strukturierte Methodik und sichere Anwendung von DSGVO- und Barrierefreiheitsvorgaben.</p>
 
           <h3 class="label mt-12 border-t border-mist pt-4 text-graphite">Berufserfahrung</h3>
 
           <div class="mt-6">
-            <p class="text-s17 font-bold text-ink">Product Designer — UX/UI &amp; Web · Horl 1993 GmbH, Freiburg · 09/2023 – heute</p>
-            <p class="mt-2 max-w-measure text-s15 text-graphite">Vertragstitel: Grafikdesigner. Beförderung von Junior auf Mid-Level (01/2025); einer von zwei Designern im Digital-Track eines vierköpfigen Designteams.</p>
+            <p class="text-s17 font-bold text-ink">UX/UI Designer — Produktdesign &amp; Web · Horl 1993 GmbH, Freiburg · 09/2023 – heute</p>
+            <p class="mt-2 max-w-measure text-s15 text-graphite">Beförderung zum Mid-Level (01/2025). Einer von zwei Digital-Designern im vierköpfigen Team: Web, E-Commerce, interne Tools.</p>
             <ul class="mt-4 flex max-w-measure list-disc flex-col gap-3 pl-5 text-s17 text-graphite">
-              <li>Konzeption und Einführung des ersten Produktdesignsystems von Horl von 0 auf 1 — Design-Tokens, Komponentenbibliothek und Nutzungsrichtlinien in Figma — übernommen in Web und Mobile von Design und Engineering.</li>
-              <li>Leitung des End-to-End-Redesigns priorisierter E-Commerce-Flows: +22 % Nutzerinteraktion (Google Analytics 4).</li>
+              <li>Konzeption und Einführung des ersten Produktdesignsystems von Horl von Grund auf — Design-Tokens, Komponentenbibliothek und Nutzungsrichtlinien in Figma — übernommen in Web und Mobile von Design und Engineering.</li>
               <li>Verantwortung für UX-Flows und Interface-Logik der internen SAP-Einführung nach SAP Fiori Design Guidelines; Abstimmung zwischen Operations und Engineering bei komplexen Genehmigungsworkflows.</li>
+              <li>Leitung des End-to-End-Redesigns priorisierter E-Commerce-Flows: +22 % Engagement-Rate (Google Analytics 4).</li>
               <li>Durchführung von 15+ Usability-Tests und 10+ Nutzerinterviews (Think-Aloud, Card-Sorting, heuristische Evaluation) mit Maze und Hotjar; Umsetzung der Erkenntnisse in Informationsarchitektur und Navigation.</li>
-              <li>Barrierefreie Umsetzung der Redesigns nach WCAG 2.1 AA — Kontraste, Fokusreihenfolge, Tastaturnavigation, semantische Struktur — im Einklang mit BFSG/EAA.</li>
-              <li>Leitung des Amazon-Markencreatives (Listings, A+ Content, Brand Story): +17 % Umsatz bei priorisierten SKUs (Amazon Brand Analytics).</li>
-              <li>Erstellung interaktiver Prototypen in Figma und Framer; optimierte Entwickler-Übergabe durch token-basierte Specs und dokumentierte Komponentenzustände.</li>
+              <li>Barrierefreie Umsetzung der Redesigns nach WCAG 2.1 AA (Kontraste, Fokusreihenfolge, Tastaturnavigation, Semantik) gemäß BFSG/EAA.</li>
+              <li>Interaktive Prototypen in Figma und Framer; Entwickler-Übergabe mit token-basierten Specs und Komponentenzuständen.</li>
+              <li>Leitung der Amazon-Creatives (Listings, A+ Content, Brand Story): +17 % Umsatz bei priorisierten SKUs (Amazon Brand Analytics).</li>
             </ul>
           </div>
 
           <div class="mt-10">
-            <p class="text-s17 font-bold text-ink">Freiberuflicher Product Designer · Remote · 2023 – heute</p>
-            <p class="mt-2 max-w-measure text-s15 text-graphite">Ausgewählte Kunden: Envisia (B2B-SaaS, Telekommunikation), Dekozauber by Pierre Kublik, weitere B2B-Kunden unter NDA.</p>
+            <p class="text-s17 font-bold text-ink">Freiberuflicher Product Designer (Teilzeit, neben der Festanstellung) · Remote · 2023 – heute</p>
+            <p class="mt-2 max-w-measure text-s15 text-graphite">Kunden in der EU und den USA, u. a. Envisia (B2B-SaaS, Telekommunikation), Dekozauber by Pierre Kublik, weitere unter NDA.</p>
             <ul class="mt-4 flex max-w-measure list-disc flex-col gap-3 pl-5 text-s17 text-graphite">
-              <li>Envisia — Multi-Tenant-B2B-SaaS für Vertragsmanagement im Produktivbetrieb: End-to-End-UX für Workflows zur Vertragszuweisung, Admin-Dashboards und rollenbasierten Zugriff; Tailwind Design-Tokens, komponentenbasiertes Design, WCAG 2.1 AA, DSGVO-konform.</li>
+              <li>Envisia — Multi-Tenant-B2B-SaaS für Vertragsmanagement im Produktivbetrieb: End-to-End-UX für Workflows zur Vertragszuweisung, Admin-Dashboards und rollenbasierten Zugriff; Tailwind Design-Tokens, WCAG 2.1 AA, DSGVO-konform.</li>
               <li>Neugestaltung des Mitarbeiter-Onboardings als geführter Wizard: Reduktion von 45 auf 14 Minuten (−68 %); weniger Eingabefehler durch zentrale Validierung und Progressive Disclosure.</li>
-              <li>Gestaltung von B2B-SaaS-Oberflächen für weitere Kunden (NDA): Admin-Dashboards, mehrstufige Workflows, rollenbasierte Zugriffsmuster.</li>
-              <li>Einsatz KI-gestützter Werkzeuge (Claude Code, Lovable, Figma Make) — vom Konzept zum funktionsfähigen Prototyp in Tagen statt Wochen.</li>
+              <li>Konzeption, Entwicklung und Launch eines Webprodukts von Grund auf (NDA): UX/UI-Design und Frontend-Umsetzung mit KI-gestützter Entwicklung in Claude Code.</li>
+              <li>Gestaltung von B2B-SaaS-Oberflächen für weitere NDA-Kunden: Admin-Dashboards, mehrstufige Workflows, Rollenmodelle.</li>
+              <li>KI-gestützte Werkzeuge (Claude Code, Lovable, Figma Make): vom Konzept zum funktionsfähigen Prototyp in Tagen.</li>
             </ul>
           </div>
 
@@ -705,20 +738,20 @@
             <p class="text-s17 font-bold text-ink">Design-Praktikant · Eurobrands Group, Köln · 01/2023 – 09/2023</p>
             <ul class="mt-4 flex max-w-measure list-disc flex-col gap-3 pl-5 text-s17 text-graphite">
               <li>UX-Research (Nutzerbefragungen, Wettbewerbsanalyse) als Grundlage für Landingpage- und Kampagnendesign.</li>
-              <li>Konzeption von Landingpages nach kognitionspsychologischen und UCD-Prinzipien; höhere Nutzerinteraktion in bezahlten Kampagnen; Creatives für Meta-Kampagnen; Verbesserung der CRM-Usability intern.</li>
+              <li>Konzeption von Landingpages nach kognitionspsychologischen und UCD-Prinzipien; höhere Nutzerinteraktion in bezahlten Kampagnen; Creatives für Meta-Kampagnen; bessere Usability des internen CRM.</li>
             </ul>
           </div>
 
           <h3 class="label mt-12 border-t border-mist pt-4 text-graphite">Kenntnisse</h3>
           <dl class="mt-6 flex flex-col gap-5">
-            <div><dt class="text-s17 font-bold text-ink">UX/UI &amp; Research</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">User Experience (UX) Design, User Interface (UI) Design, Visual Design, Product Discovery, User-Centered Design (UCD), Design Thinking, Nutzerforschung, Nutzerinterviews, Usability-Testing, heuristische Evaluation, Card-Sorting, A/B-Testing, User Journey Mapping, Personas, Wireframing, Informationsarchitektur, Interaktionsdesign, User Flows, Prototyping, Responsive und Mobile-First</dd></div>
+            <div><dt class="text-s17 font-bold text-ink">Product &amp; UX</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">User Experience (UX) Design, User Interface (UI) Design, Product Discovery, User-Centered Design (UCD), Nutzerforschung, Nutzerinterviews, Usability-Testing, heuristische Evaluation, Card-Sorting, A/B-Testing, User Journey Mapping, Informationsarchitektur, User Flows, Wireframing, Prototyping, Interaktionsdesign, Responsive und Mobile-First, DIN EN ISO 9241-110</dd></div>
             <div><dt class="text-s17 font-bold text-ink">Designsysteme</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">Design-Tokens, Komponentenbibliotheken, Atomic Design, Figma Variables und Auto Layout, Dokumentation von Designsystemen, UI-Governance, Design-to-Code</dd></div>
-            <div><dt class="text-s17 font-bold text-ink">Barrierefreiheit</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">WCAG 2.1 / 2.2 AA, European Accessibility Act (EAA), BFSG, Accessibility-Audits, Tastaturnavigation, Fokusmanagement, Screenreader-taugliche Semantik</dd></div>
             <div><dt class="text-s17 font-bold text-ink">Enterprise &amp; B2B</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">SAP Fiori Design Guidelines, ERP- und Internal-Tool-UX, Admin-Dashboards, Multi-Tenant-SaaS, rollenbasierte Zugriffssteuerung (RBAC), komplexe Genehmigungsworkflows</dd></div>
+            <div><dt class="text-s17 font-bold text-ink">Barrierefreiheit</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">WCAG 2.1 / 2.2 AA, European Accessibility Act (EAA), BFSG, Accessibility-Audits, Tastaturnavigation, Fokusmanagement, Screenreader-taugliche Semantik</dd></div>
+            <div><dt class="text-s17 font-bold text-ink">Frontend &amp; KI</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">HTML, CSS, Tailwind CSS, React-Komponentenstruktur, Git-Grundlagen; Claude Code, Claude Design, Figma Make, Lovable, Prompt-basiertes Prototyping</dd></div>
+            <div><dt class="text-s17 font-bold text-ink">Werkzeuge</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">Figma, Framer, Adobe Creative Cloud (Photoshop, Illustrator, InDesign), Jira, Miro, Notion</dd></div>
             <div><dt class="text-s17 font-bold text-ink">E-Commerce</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">Conversion-orientiertes Redesign, Produktdetail- und Checkout-Flows, Amazon A+ Content und Brand Story</dd></div>
-            <div><dt class="text-s17 font-bold text-ink">Werkzeuge &amp; Frontend</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">Figma, Framer, Adobe Creative Cloud (Photoshop, Illustrator, InDesign), HTML, CSS, Tailwind CSS, Grundkenntnisse React-Komponentenstruktur, Git-Grundlagen</dd></div>
-            <div><dt class="text-s17 font-bold text-ink">KI-gestütztes Design</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">Claude Code, Claude Design, Figma Make, Lovable; Prompt-basiertes Prototyping</dd></div>
-            <div><dt class="text-s17 font-bold text-ink">Analytics &amp; Arbeitsweise</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">Google Analytics 4, Hotjar, Maze; Jira, Miro, Notion, Agile / Scrum, funktionsübergreifende Zusammenarbeit, Stakeholder-Management, Design-Critique, Workshop-Moderation</dd></div>
+            <div><dt class="text-s17 font-bold text-ink">Analytics &amp; Arbeitsweise</dt><dd class="mt-1 max-w-measure text-s17 text-graphite">Google Analytics 4, Matomo, Hotjar, Maze, Optimizely; Agile / Scrum, funktionsübergreifende Zusammenarbeit, Stakeholder-Management, Design-Critique, Workshop-Moderation</dd></div>
           </dl>
 
           <h3 class="label mt-12 border-t border-mist pt-4 text-graphite">Sprachen</h3>
@@ -731,15 +764,15 @@
 
       <div class="sticky bottom-0 z-10 border-t border-mist bg-white px-gut py-4 lg:px-gut-lg">
         <div class="cv-foot flex flex-wrap items-center justify-start gap-3">
-          <a href="./assets/docs/Boris_Onofrei_CV_ProductDesigner_EN.pdf" download lang="en" class="btn-solid text-s17">
-            <span>Download CV PDF (English)</span>
-            <!-- Font Awesome Free 7.3.1, Solid: download -->
-            <svg class="btn-solid__arrow" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M352 96C352 78.3 337.7 64 320 64C302.3 64 288 78.3 288 96L288 306.7L246.6 265.3C234.1 252.8 213.8 252.8 201.3 265.3C188.8 277.8 188.8 298.1 201.3 310.6L297.3 406.6C309.8 419.1 330.1 419.1 342.6 406.6L438.6 310.6C451.1 298.1 451.1 277.8 438.6 265.3C426.1 252.8 405.8 252.8 393.3 265.3L352 306.7L352 96zM160 384C124.7 384 96 412.7 96 448L96 480C96 515.3 124.7 544 160 544L480 544C515.3 544 544 515.3 544 480L544 448C544 412.7 515.3 384 480 384L433.1 384L376.5 440.6C345.3 471.8 294.6 471.8 263.4 440.6L206.9 384L160 384zM464 440C477.3 440 488 450.7 488 464C488 477.3 477.3 488 464 488C450.7 488 440 477.3 440 464C440 450.7 450.7 440 464 440z"></path></svg>
+          <a href="./assets/docs/Boris_Onofrei_CV_ProductDesigner_EN.pdf" target="_blank" rel="noopener" lang="en" class="btn-solid text-s17">
+            <span>Open CV PDF (English)</span>
+            <!-- Font Awesome Free 7.3.1, Regular: file-lines -->
+            <svg class="btn-solid__arrow" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M192 112L304 112L304 200C304 239.8 336.2 272 376 272L464 272L464 512C464 520.8 456.8 528 448 528L192 528C183.2 528 176 520.8 176 512L176 128C176 119.2 183.2 112 192 112zM352 131.9L444.1 224L376 224C362.7 224 352 213.3 352 200L352 131.9zM192 64C156.7 64 128 92.7 128 128L128 512C128 547.3 156.7 576 192 576L448 576C483.3 576 512 547.3 512 512L512 250.5C512 233.5 505.3 217.2 493.3 205.2L370.7 82.7C358.7 70.7 342.5 64 325.5 64L192 64zM248 320C234.7 320 224 330.7 224 344C224 357.3 234.7 368 248 368L392 368C405.3 368 416 357.3 416 344C416 330.7 405.3 320 392 320L248 320zM248 416C234.7 416 224 426.7 224 440C224 453.3 234.7 464 248 464L392 464C405.3 464 416 453.3 416 440C416 426.7 405.3 416 392 416L248 416z"></path></svg>
           </a>
-          <a href="./assets/docs/Boris_Onofrei_Lebenslauf_Produktdesigner_DE.pdf" download lang="de" class="btn-solid text-s17">
-            <span>Lebenslauf PDF herunterladen (Deutsch)</span>
-            <!-- Font Awesome Free 7.3.1, Solid: download -->
-            <svg class="btn-solid__arrow" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M352 96C352 78.3 337.7 64 320 64C302.3 64 288 78.3 288 96L288 306.7L246.6 265.3C234.1 252.8 213.8 252.8 201.3 265.3C188.8 277.8 188.8 298.1 201.3 310.6L297.3 406.6C309.8 419.1 330.1 419.1 342.6 406.6L438.6 310.6C451.1 298.1 451.1 277.8 438.6 265.3C426.1 252.8 405.8 252.8 393.3 265.3L352 306.7L352 96zM160 384C124.7 384 96 412.7 96 448L96 480C96 515.3 124.7 544 160 544L480 544C515.3 544 544 515.3 544 480L544 448C544 412.7 515.3 384 480 384L433.1 384L376.5 440.6C345.3 471.8 294.6 471.8 263.4 440.6L206.9 384L160 384zM464 440C477.3 440 488 450.7 488 464C488 477.3 477.3 488 464 488C450.7 488 440 477.3 440 464C440 450.7 450.7 440 464 440z"></path></svg>
+          <a href="./assets/docs/Boris_Onofrei_Lebenslauf_Produktdesigner_DE.pdf" target="_blank" rel="noopener" lang="de" class="btn-solid text-s17">
+            <span>Lebenslauf PDF öffnen (Deutsch)</span>
+            <!-- Font Awesome Free 7.3.1, Regular: file-lines -->
+            <svg class="btn-solid__arrow" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M192 112L304 112L304 200C304 239.8 336.2 272 376 272L464 272L464 512C464 520.8 456.8 528 448 528L192 528C183.2 528 176 520.8 176 512L176 128C176 119.2 183.2 112 192 112zM352 131.9L444.1 224L376 224C362.7 224 352 213.3 352 200L352 131.9zM192 64C156.7 64 128 92.7 128 128L128 512C128 547.3 156.7 576 192 576L448 576C483.3 576 512 547.3 512 512L512 250.5C512 233.5 505.3 217.2 493.3 205.2L370.7 82.7C358.7 70.7 342.5 64 325.5 64L192 64zM248 320C234.7 320 224 330.7 224 344C224 357.3 234.7 368 248 368L392 368C405.3 368 416 357.3 416 344C416 330.7 405.3 320 392 320L248 320zM248 416C234.7 416 224 426.7 224 440C224 453.3 234.7 464 248 464L392 464C405.3 464 416 453.3 416 440C416 426.7 405.3 416 392 416L248 416z"></path></svg>
           </a>
         </div>
       </div>
@@ -750,11 +783,11 @@
 <!-- ============================================================
      SCRIPTS — copy and language (main.js), then the motion layer
      ============================================================ -->
-<script src="./assets/js/main.js?v=20261108c"></script>
+<script src="./assets/js/main.js?v=20261202c"></script>
 <script src="./assets/js/vendor/gsap.min.js"></script>
 <script src="./assets/js/vendor/ScrollTrigger.min.js"></script>
 <script src="./assets/js/vendor/lenis.min.js"></script>
-<script src="./assets/js/motion.js?v=20261108c"></script>
+<script src="./assets/js/motion.js?v=20261202c"></script>
 
 </body>
 </html>

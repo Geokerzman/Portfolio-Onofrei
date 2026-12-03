@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en" data-card-surface="solid" data-dark-reach="work" data-card-scale="contained">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>envisia Finder — Split view redesign · Boris Onofrei</title>
+<meta name="description" content="One task, checking an invoice and passing it on, lived in three containers with three block orders and four save buttons. One workspace replaces them: the document stays in view, and the screen leads to what is missing instead of locking the step.">
+<meta name="author" content="Boris Onofrei">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://borisonofrei.design/work/envisia.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="envisia Finder — Split view redesign · Boris Onofrei">
+<meta property="og:description" content="One task, checking an invoice and passing it on, lived in three containers with three block orders and four save buttons. One workspace replaces them.">
+<meta property="og:url" content="https://borisonofrei.design/work/envisia.html">
+<meta property="og:site_name" content="Boris Onofrei">
+<meta property="og:image" content="https://borisonofrei.design/assets/images/meta/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/images/meta/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/main.css?v=20261202c">
+<link rel="stylesheet" href="../assets/css/tailwind.css?v=20261202c">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261202c">
+<link rel="stylesheet" href="../assets/css/pages.css?v=20261202c">
+  <!-- Icons: Font Awesome Free 7.3.1 by @fontawesome, https://fontawesome.com/license/free (Icons: CC BY 4.0) -->
+</head>
+<body class="font-body bg-paper text-ink antialiased page-sub page-case" data-root="../">
+<a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-gut focus:top-4 focus:z-50 focus:bg-surface focus:px-4 focus:py-3 focus:text-s15 focus:font-medium" data-i18n="a11y.skip">Skip to content</a>
+<header class="nav">
+  <nav class="nav__bar" aria-label="Primary">
+    <a href="../index.html" data-page-link class="nav__logo"><span>Boris&nbsp;Onofrei</span></a>
+
+    <ul class="nav__links" role="list">
+      <li><a href="../index.html#work" data-page-link data-i18n="nav.work">Work</a></li>
+      <li><a href="../index.html#capabilities" data-page-link data-i18n="nav.skills">Skills</a></li>
+      <li><a href="../index.html#about" data-page-link data-i18n="nav.about">About</a></li>
+      <li><a href="../index.html#experience" data-page-link data-i18n="nav.experience">Experience</a></li>
+      <li><a href="../index.html#contact" data-page-link data-i18n="nav.contact">Contact</a></li>
+    </ul>
+
+    <div class="nav__lang" role="group" aria-label="Language" data-i18n-aria="a11y.language">
+      <button type="button" id="lang-en" data-lang="en" aria-pressed="true">EN</button>
+      <span aria-hidden="true">/</span>
+      <button type="button" id="lang-de" data-lang="de" aria-pressed="false">DE</button>
+    </div>
+
+    <a id="cv-link" class="btn btn--blue btn--sm nav__cv" href="../assets/docs/Boris_Onofrei_CV_ProductDesigner_EN.pdf" target="_blank" rel="noopener" data-i18n="nav.cv" data-i18n-href="nav.cvHref">CV (PDF)</a>
+
+    <button type="button" id="menu-button" class="nav__menu" aria-controls="menu-panel" aria-expanded="false" data-i18n-aria="a11y.menu" aria-label="Menu">
+      <!-- Font Awesome Free 7.3.1, Solid: bars -->
+      <svg class="icon" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z"></path></svg>
+    </button>
+
+    <span class="nav__progress" aria-hidden="true"><span id="read-progress-bar"></span></span>
+  </nav>
+
+  <div id="menu-panel" class="nav__panel" hidden>
+    <ul role="list">
+      <li><a href="../index.html#work" data-page-link data-i18n="nav.work">Work</a></li>
+      <li><a href="../index.html#capabilities" data-page-link data-i18n="nav.skills">Skills</a></li>
+      <li><a href="../index.html#about" data-page-link data-i18n="nav.about">About</a></li>
+      <li><a href="../index.html#experience" data-page-link data-i18n="nav.experience">Experience</a></li>
+      <li><a href="../index.html#contact" data-page-link data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="nav__panel-lang" role="group" aria-label="Language" data-i18n-aria="a11y.language">
+      <span data-i18n="a11y.language">Language</span>
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <span aria-hidden="true">/</span>
+      <button type="button" data-lang="de" aria-pressed="false">DE</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="case-hero" aria-labelledby="case-title">
+    <div class="mx-auto max-w-container px-gut pt-6 lg:px-gut-lg lg:pt-10">
+      <a href="../index.html#work" class="case-back nav-link" data-page-link><!-- Font Awesome Free 7.3.1, Solid: arrow-left --><svg width="18" height="18" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M73.4 297.4C60.9 309.9 60.9 330.2 73.4 342.7L233.4 502.7C245.9 515.2 266.2 515.2 278.7 502.7C291.2 490.2 291.2 469.9 278.7 457.4L173.3 352L544 352C561.7 352 576 337.7 576 320C576 302.3 561.7 288 544 288L173.3 288L278.7 182.6C291.2 170.1 291.2 149.8 278.7 137.3C266.2 124.8 245.9 124.8 233.4 137.3L73.4 297.3z"></path></svg><span data-i18n="case.back">All work</span></a>
+      <p class="label mt-10 text-s15 text-white/60 lg:mt-14" data-i18n="work.cases.3.label">01 / Case study</p>
+      <h1 id="case-title" class="case-hero__title mt-4"><span data-i18n="work.cases.3.csHeadDim">envisia Finder</span><span class="accent" data-i18n="work.cases.3.csHeadStrong">Split view redesign</span></h1>
+      <p class="mt-6 max-w-measure text-s20 text-onmute" data-i18n="work.cases.3.context">Desktop web · B2B document management · Invoice approval</p>
+      <ul class="mt-8 flex flex-wrap gap-2 sm:gap-3" role="list"><li class="hero-tag" data-i18n="work.cases.3.tags.0">UX research</li><li class="hero-tag" data-i18n="work.cases.3.tags.1">Enterprise UX</li><li class="hero-tag" data-i18n="work.cases.3.tags.2">Clickable prototype</li></ul>
+    </div>
+    <div class="case-cover-band mt-12 lg:mt-16">
+      <div class="mx-auto max-w-container px-gut lg:px-gut-lg">
+        <div class="case-hero__cover"><img src="../assets/images/work/envisia/case-cover.webp" width="2400" height="1350" alt="The envisia Finder workspace on a laptop standing on a dark ledge in front of olive ribbed panels: task list, document panel and invoice viewer, with the marked cost-centre field and the approval message with undo lifted out of the screen." fetchpriority="high" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="case-body">
+    <div class="mx-auto max-w-container px-gut pb-rhythm pt-12 lg:px-gut-lg lg:pb-rhythm-lg lg:pt-20">
+      <div class="case-layout">
+        <div class="case-aside">
+          <nav class="case-toc hidden lg:block" aria-labelledby="toc-label">
+            <p id="toc-label" class="case-toc__label" data-i18n="case.contents">Contents</p>
+            <ol role="list">
+              <li><a href="#overview" data-toc="overview"><span>01</span><span data-i18n="case.overview">Overview</span></a></li>
+              <li><a href="#s02" data-toc="s02"><span>02</span><span>The problem</span></a></li>
+              <li><a href="#s03" data-toc="s03"><span>03</span><span>Today</span></a></li>
+              <li><a href="#s04" data-toc="s04"><span>04</span><span>Research</span></a></li>
+              <li><a href="#s05" data-toc="s05"><span>05</span><span>Principles</span></a></li>
+              <li><a href="#s06" data-toc="s06"><span>06</span><span>Directions</span></a></li>
+              <li><a href="#s07" data-toc="s07"><span>07</span><span>The workspace</span></a></li>
+              <li><a href="#s08" data-toc="s08"><span>08</span><span>Main flow</span></a></li>
+              <li><a href="#s09" data-toc="s09"><span>09</span><span>In place</span></a></li>
+              <li><a href="#s10" data-toc="s10"><span>10</span><span>Stack mode</span></a></li>
+              <li><a href="#s11" data-toc="s11"><span>11</span><span>Suche</span></a></li>
+              <li><a href="#s12" data-toc="s12"><span>12</span><span>The system</span></a></li>
+              <li><a href="#s13" data-toc="s13"><span>13</span><span>Results</span></a></li>
+              <li><a href="#s14" data-toc="s14"><span>14</span><span>Next steps</span></a></li>
+            </ol>
+          </nav>
+          <details class="case-toc-m lg:hidden">
+            <summary><span data-i18n="case.contents">Contents</span><span class="case-toc-m__count">14 <span data-i18n="case.sections">sections</span></span></summary>
+            <nav class="case-toc" aria-label="Case study contents" data-i18n-aria="a11y.contentsNav">
+              <ol role="list">
+              <li><a href="#overview" data-toc="overview"><span>01</span><span data-i18n="case.overview">Overview</span></a></li>
+              <li><a href="#s02" data-toc="s02"><span>02</span><span>The problem</span></a></li>
+              <li><a href="#s03" data-toc="s03"><span>03</span><span>Today</span></a></li>
+              <li><a href="#s04" data-toc="s04"><span>04</span><span>Research</span></a></li>
+              <li><a href="#s05" data-toc="s05"><span>05</span><span>Principles</span></a></li>
+              <li><a href="#s06" data-toc="s06"><span>06</span><span>Directions</span></a></li>
+              <li><a href="#s07" data-toc="s07"><span>07</span><span>The workspace</span></a></li>
+              <li><a href="#s08" data-toc="s08"><span>08</span><span>Main flow</span></a></li>
+              <li><a href="#s09" data-toc="s09"><span>09</span><span>In place</span></a></li>
+              <li><a href="#s10" data-toc="s10"><span>10</span><span>Stack mode</span></a></li>
+              <li><a href="#s11" data-toc="s11"><span>11</span><span>Suche</span></a></li>
+              <li><a href="#s12" data-toc="s12"><span>12</span><span>The system</span></a></li>
+              <li><a href="#s13" data-toc="s13"><span>13</span><span>Results</span></a></li>
+              <li><a href="#s14" data-toc="s14"><span>14</span><span>Next steps</span></a></li>
+              </ol>
+            </nav>
+          </details>
+        </div>
+        <article id="case-body" class="case-article" lang="en" aria-labelledby="case-title">
+<div id="overview" data-toc-target="">
+  <p class="cs-lede">In envisia Finder, one everyday task (open an invoice, check what was recognised, fill the gap, pass it on) lived in three different containers. Each showed other blocks in another order, with its own save buttons and its own dead ends. I folded them into one workspace: the document stays in view, the screen leads to what is missing instead of locking the step, and every step can be undone.</p>
+  <p class="cs-foot">Client project for envisia, a German document management system · UX phase · November 2026</p>
+
+  <dl class="cs-meta">
+    <div class="cs-meta__cell"><dt>Role</dt><dd>UX designer - audit, research, concept, wireframes, prototype</dd></div>
+    <div class="cs-meta__cell"><dt>Scope</dt><dd>11 pain points, 19 screens, 3 system boards, 1 clickable prototype</dd></div>
+    <div class="cs-meta__cell"><dt>Platform</dt><dd>Desktop web, 1440px and large screens</dd></div>
+    <div class="cs-meta__cell"><dt>Timeframe</dt><dd>About 2 weeks, from brief to presentation</dd></div>
+    <div class="cs-meta__cell"><dt>Tools</dt><dd>Claude Code, Figma</dd></div>
+    <div class="cs-meta__cell"><dt>Standard</dt><dd>WCAG 2.2 AA target · GoBD</dd></div>
+  </dl>
+
+  </div><section class="cs-block" id="s02" data-toc-target="" aria-labelledby="s02-h">
+    <p class="cs-eyebrow">02 / THE PROBLEM</p>
+    <h2 class="cs-h" id="s02-h"><span>ONE TASK.</span><span class="cs-h__accent">THREE CONTAINERS.</span></h2>
+    <p class="cs-p">envisia Finder is where accounting teams receive, check and approve invoices. Every document sits in a process step, and the job is always the same: open it, check the recognised data, fill what is missing, then approve it or pass it on.</p>
+    <p class="cs-p">That one job could happen in three places. The preview modal had no invoice data and ended in a dead end. The split view had no file selector and scrolled as one piece. The document page had everything, but without the list, so every visit meant leaving the work queue.</p>
+    <p class="cs-p">Each container showed different blocks in a different order. «Speichern» sat in four places. The client's brief named 11 pain points, with 18 annotated screenshots and 12 functions that were missing from the split view.</p>
+    <ul class="cs-strip">
+      <li><span>Containers</span><strong>3</strong></li>
+      <li><span>Save buttons</span><strong>4 places</strong></li>
+      <li><span>Block orders</span><strong>3</strong></li>
+      <li><span>Pain points in the brief</span><strong>11</strong></li>
+    </ul>
+    <p class="cs-close">The brief asked for a better split view. The real problem was that there were three of them.</p>
+  </section>
+
+  <section class="cs-block" id="s03" data-toc-target="" aria-labelledby="s03-h">
+    <p class="cs-eyebrow">03 / TODAY</p>
+    <h2 class="cs-h" id="s03-h"><span>BIGGER IS NOT</span><span class="cs-h__accent">THE SAME AS VISIBLE.</span></h2>
+    <p class="cs-p">Three screens from the brief show the pattern. The most important workflow (process step, business partner, additional fields, file number, comments) is stacked in one column that scrolls together with the toolbar and the document.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/before/before-1-main-workflow.webp" width="1568" height="758" alt="Today's split view in envisia Finder: the document list on the left, a middle column with the process, business partner, additional fields, file number and comment blocks marked in green, the invoice on the right, and a global save button above the blocks." loading="lazy" decoding="async"></div>
+    <figcaption>Today · the main workflow in the split view</figcaption>
+  </figure>
+    <p class="cs-p">Making the viewer wider did not help. With the sidebar hidden and the list narrowed, the page grows from 567 to 825 px wide, but the title, the action bar, the notice banner and the viewer header take 233 px above it. In a 928 px window only 675 px of the document stay visible; the preview modal showed 821.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/before/before-2-viewer-height.webp" width="1568" height="758" alt="The same split view with the sidebar hidden and the list narrowed: annotations show the page is now 825 pixels wide but starts 233 pixels down, so only 675 pixels of height and 63 percent of the page stay visible." loading="lazy" decoding="async"></div>
+    <figcaption>Today · a wider viewer, but no more of the page</figcaption>
+  </figure>
+    <p class="cs-p">And when a required field is empty, the process locks. The 1-Click buttons disappear, the step arrows do nothing, and the lock stays even after the field is filled, because it checks the saved state. The only key is «Speichern», which has scrolled out of view by then.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/before/before-3-save-lock.webp" width="1568" height="758" alt="The split view with a red message in the process block: the step is locked until all red-marked fields are filled. Annotations note the field is already filled but navigation stays locked, and only save unlocks it." loading="lazy" decoding="async"></div>
+    <figcaption>Today · the process is locked until the user saves</figcaption>
+  </figure>
+    <p class="cs-note">Screenshots and annotations from the client's brief, demo data. The user name in the activity banner is blurred.</p>
+  </section>
+
+  <section class="cs-block" id="s04" data-toc-target="" aria-labelledby="s04-h">
+    <p class="cs-eyebrow">04 / RESEARCH</p>
+    <h2 class="cs-h" id="s04-h"><span>I RECORDED MYSELF</span><span class="cs-h__accent">BEFORE I DREW ANYTHING.</span></h2>
+    <p class="cs-p">A brief describes what its author already noticed. To find the rest, I worked through the demo instance myself and recorded it: 4.5 minutes, 66 key frames, every click, dead end and duplicated control written down with its timestamp.</p>
+    <p class="cs-p">The recording confirmed the brief and added 10 findings it did not have. Four of them changed the design.</p>
+    <ul class="cs-list">
+      <li><strong>Data from one file, another file on screen.</strong> In a folder with two files, the viewer showed an invoice for €8,925.00 while the fields held the data of a €22.61 one. The split view could not open the second file, and the title did not change. It was possible to approve the wrong document.</li>
+      <li><strong>The modal is a dead end.</strong> Its process block asks to fill «alle rot markierten Rechnungsinhalte», but the modal has no invoice-content block. The only way out is «Zur Dokumentenansicht».</li>
+      <li><strong>When everything is red, nothing stands out.</strong> All 36 rows in the queue carried the same red escalation bar. The signal had stopped being a signal.</li>
+      <li><strong>One row, four click targets.</strong> The thumbnail opened the modal, «›» the page, the link the file and the row itself the split view. A layout toggle that did not show its state was pressed six times in a row in the recording.</li>
+    </ul>
+    <p class="cs-p">Then the market and the rules. Ten products that handle invoices (DATEV, Candis, Lexware, sevDesk, Rossum, DocuWare, ELO, d.velop, GetMyInvoices, Moss), and six documented design systems (SAP Fiori, Microsoft, Salesforce, IBM Carbon, GitLab, GOV.UK with NN/g) for the exact questions this screen raises: where save lives, when a step may block, how errors are named, how columns scroll.</p>
+    <ul class="cs-strip">
+      <li><span>Demo recording</span><strong>4.5 min · 66 frames</strong></li>
+      <li><span>New findings</span><strong>10</strong></li>
+      <li><span>Products compared</span><strong>10</strong></li>
+      <li><span>Design systems</span><strong>6</strong></li>
+    </ul>
+    <p class="cs-p">German law sets hard limits on an invoice screen, so I listed the ones that change the interface:</p>
+    <ul class="cs-list">
+      <li><strong>GoBD:</strong> the original must stay recognisable and every change is logged. Rotating or deleting pages happens before archiving; after that only as a new version. Stamps are a separate layer.</li>
+      <li><strong>E-invoices:</strong> every German company has had to receive them since January 2025. An XML file has no pages, so it needs a readable view, a switch to the source, and no page editing.</li>
+      <li><strong>Four-eyes approval and retention:</strong> who approved what stays visible in the history, and invoices are kept for 8 years, so deleting inside that period is unavailable and the interface says why.</li>
+    </ul>
+    <p class="cs-pull">12 interaction rules and 8 legal constraints. Every wireframe was checked against them.</p>
+  </section>
+
+  <section class="cs-block" id="s05" data-toc-target="" aria-labelledby="s05-h">
+    <p class="cs-eyebrow">05 / PRINCIPLES</p>
+    <h2 class="cs-h" id="s05-h"><span>ONE SCREEN</span><span class="cs-h__accent">THAT LEADS.</span></h2>
+    <p class="cs-p">The research boiled down to one idea: the document is always in view, the system shows what is missing, and the user sets the pace. Three principles turned that into something every screen could be tested against. I kept their German names, because they were written for a German team.</p>
+    <ul class="cs-cards" role="list">
+      <li><span class="cs-cards__n">01</span><h3>Dokument im Blick<em>Document in view</em></h3><p>The document never scrolls away and never hides behind a modal. Each column scrolls on its own.</p></li>
+      <li><span class="cs-cards__n">02</span><h3>Führen statt sperren<em>Lead, don't lock</em></h3><p>When something is missing, the screen names it and puts the cursor in the field. It never just refuses.</p></li>
+      <li><span class="cs-cards__n">03</span><h3>Sicher und ruhig<em>Safe and calm</em></h3><p>Nothing is lost silently, nothing jumps around, and every step can be undone instead of confirmed.</p></li>
+    </ul>
+  </section>
+
+  <section class="cs-block" id="s06" data-toc-target="" aria-labelledby="s06-h">
+    <p class="cs-eyebrow">06 / DIRECTIONS</p>
+    <h2 class="cs-h" id="s06-h"><span>THREE DIRECTIONS.</span><span class="cs-h__accent">ONE BASE, ONE MODE, ONE FOR LATER.</span></h2>
+    <p class="cs-p">Volume decides a lot here. Some users approve one invoice a day, others more than a hundred. I worked out three directions for the same workspace and compared them on what users already know, what the heavy users need and what the system can deliver today.</p>
+    <ul class="cs-cards" role="list">
+      <li class="is-chosen"><span class="cs-cards__n">A</span><h3>Inbox</h3><p>List, panel and document side by side. The list stays on the left, where users know it. Good for mixed work, from 1 to 100+ documents a day.</p><span class="cs-cards__tag">The base</span></li>
+      <li class="is-chosen"><span class="cs-cards__n">B</span><h3>Stack</h3><p>One document after another; the list shrinks to a strip and the main button becomes «Freigeben und weiter». Good for long series of similar invoices.</p><span class="cs-cards__tag">A mode inside A</span></li>
+      <li><span class="cs-cards__n">C</span><h3>Document in the centre</h3><p>A large document with a checklist; each field is highlighted on the page. It needs field positions from text recognition.</p><span class="cs-cards__tag">Explored, kept for later</span></li>
+    </ul>
+    <p class="cs-p">A keeps the most of what users know, so onboarding stays short. B gives the heavy users speed without a second screen to learn. C is the biggest change and depends on data the system does not have yet. Its status marks at each field (✓ recognised, ? check, ! missing) made it into A.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/boards/brief-3-path.webp" width="2880" height="1680" alt="Board titled How I got to this solution: seven steps from brief, demo recording, market, rules and law, concept and decision to wireframes, above three direction cards, inbox, stack and document in the centre, and the reasons for choosing A with B." loading="lazy" decoding="async"></div>
+    <figcaption>Seven steps, three directions, and why A with B</figcaption>
+  </figure>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/screens/w14-document-centre.webp" width="2880" height="1800" alt="Wireframe of direction C: the invoice takes most of the width, and the panel on the right becomes a checklist of all fields with recognised, check and missing marks." loading="lazy" decoding="async"></div>
+    <figcaption>W14 · Direction C, explored and parked</figcaption>
+  </figure>
+  </section>
+
+  <section class="cs-block" id="s07" data-toc-target="" aria-labelledby="s07-h">
+    <p class="cs-eyebrow">07 / THE WORKSPACE</p>
+    <h2 class="cs-h" id="s07-h"><span>LEARN THE SCREEN</span><span class="cs-h__accent">ONCE.</span></h2>
+    <p class="cs-p">Before any detail, the whole workspace as empty zones. One screen, three columns, always in the same order: L the list, P the panel of the open document, V the document itself. Every later screen only fills these zones or changes their state. Nothing moves to a new place.</p>
+    <ul class="cs-list">
+      <li><strong>Each column scrolls on its own.</strong> The footer at the bottom of P and the toolbar above V never scroll away.</li>
+      <li><strong>The dividers can be dragged</strong>, with limits (list 280, panel 380, viewer 420 px), and a double-click resets them. The list hides with one button.</li>
+      <li><strong>Aufgaben and Suche open the same workspace.</strong> Only the list on the left changes.</li>
+    </ul>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/boards/w00c-zones.webp" width="2880" height="1800" alt="Bare structure of the workspace as grey zones: a top bar, the list column L, the document panel P with a fixed footer, and the viewer V with a fixed toolbar." loading="lazy" decoding="async"></div>
+    <figcaption>W00c · The bare structure: list, panel, viewer</figcaption>
+  </figure>
+    <p class="cs-p">Then the whole flow on one page. Every arrow is one click, labelled with what you click. The main flow takes one invoice from the list to «Freigeben»; branches go one click there and one click back; stack mode and Suche sit on the same screen.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/boards/w00-flow-map.webp" width="2880" height="2300" alt="Flow map of all wireframes: the main flow from the task list to approval and the next document, branches for folder, pages, history, full view and stamp that return to the document, plus stack mode, search and the way back into a process." loading="lazy" decoding="async"></div>
+    <figcaption>W00 · Flow map: every screen, every click</figcaption>
+  </figure>
+    <p class="cs-pull">Every screen has a way forward and a way back. No dead ends.</p>
+  </section>
+
+  <section class="cs-block" id="s08" data-toc-target="" aria-labelledby="s08-h">
+    <p class="cs-eyebrow">08 / MAIN FLOW</p>
+    <h2 class="cs-h" id="s08-h"><span>ONE INVOICE,</span><span class="cs-h__accent">FROM THE LIST TO «FREIGEBEN».</span></h2>
+    <p class="cs-p">All screens follow one invoice, Musterbau RE-2026-1042, so every state has a visible cause. It starts in the task list. The two near-identical lists become «Aufgaben 36» and «Suche», and the badge counts only the documents waiting for me. The 270 px tree on the left becomes one button. A row shows partner and number, amount, escalation and hints, says when a folder holds several files, and the whole row is one click target.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/screens/w01-task-list.webp" width="2880" height="1800" alt="Wireframe of the task list: the Aufgaben tab with 36 documents, a tray button, search and filter, rows with supplier, number, amount, escalation and hint badges, and a start stack button at the bottom." loading="lazy" decoding="async"></div>
+    <figcaption>W01 · Aufgaben, sorted by urgency</figcaption>
+  </figure>
+    <p class="cs-p">A click opens the document next to the list, which stays visible. The header pages through the queue with «‹ 1 von 36 ›». Tabs hold «Bearbeiten · Verlauf · Mappe (2)», and the hint line on top says «✓ Keine Hinweise» when the automatic checks passed. The empty cost centre stays calm, not orange, because nobody has tried a step yet. The footer always has three rows: status, what happens next, and the steps, with «Freigeben» first.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/screens/w02-document-open.webp" width="2880" height="1800" alt="Wireframe of an open document: the list on the left with the selected row, the panel with header, tabs, hint line and collapsed blocks with one open required field, a footer with status, a next-document checkbox and the approve button, and the invoice in the viewer." loading="lazy" decoding="async"></div>
+    <figcaption>W02 · Document open, next to the list</figcaption>
+  </figure>
+    <p class="cs-p">Here is the moment that used to lock. The user presses «Freigeben» with the cost centre empty. The block turns orange and the cursor is already in the field, with the usual value for this supplier and the recently used ones as suggestions. The hint line and the footer say the same thing. No dialog, no lock: «Freigeben» saves on the way, and the backend still validates the saved state.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/screens/w03-required-field.webp" width="2880" height="1800" alt="Wireframe after pressing approve with an empty field: the cost centre block is orange with the cursor in the field and value suggestions, and both the hint line and the footer name the missing field." loading="lazy" decoding="async"></div>
+    <figcaption>W03 · Required field marked after the attempt</figcaption>
+  </figure>
+    <p class="cs-p">Approved. A message says what happened and where the document went: «RE-2026-1042 freigegeben · jetzt bei M. Muster · Rückgängig». Undo stays for about 10 seconds and pauses while the pointer rests on it. The next document opens by itself, because «Danach nächstes Dokument öffnen» is ticked, and the choice is remembered. It is an e-invoice with a blocking check, so its hint line is orange, and «Seiten bearbeiten» is grey: the XML is the original.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/screens/w04-approved-next.webp" width="2880" height="1800" alt="Wireframe after approval: a message with an undo link and a countdown line, the approved invoice gone from the list, and the next document, an e-invoice, open with an orange hint line." loading="lazy" decoding="async"></div>
+    <figcaption>W04 · Approved, the next document opens</figcaption>
+  </figure>
+    <p class="cs-p">One click on the hint line answers «what is left to do?». Duplicate warnings, amount mismatches and unknown partners used to be scattered over different blocks. Now every check sits in one place, only the blocking one is orange, and the others can be dismissed, with the decision logged in the history. The same marks appear at the fields.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/screens/w05-hints.webp" width="2880" height="1800" alt="Wireframe with the hints expanded: one orange blocking check and two dismissible ones with ignore, not a duplicate and compare actions, and status marks next to the fields of the e-invoice." loading="lazy" decoding="async"></div>
+    <figcaption>W05 · Every check in one place</figcaption>
+  </figure>
+    <p class="cs-p">The flow repeats until the tray is empty, and then it ends clearly: what happened to the documents today, and where to go next. Nobody lands on an empty list without a next step.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/screens/w18-tray-done.webp" width="2880" height="1800" alt="Wireframe of an empty tray: a summary of what happened to today's documents, a note that nothing is waiting, and buttons to choose another tray or go to search." loading="lazy" decoding="async"></div>
+    <figcaption>W18 · Tray done</figcaption>
+  </figure>
+  </section>
+
+  <section class="cs-block" id="s09" data-toc-target="" aria-labelledby="s09-h">
+    <p class="cs-eyebrow">09 / IN PLACE</p>
+    <h2 class="cs-h" id="s09-h"><span>EVERYTHING FROM THE DOCUMENT PAGE,</span><span class="cs-h__accent">WITHOUT LEAVING THE LIST.</span></h2>
+    <p class="cs-p">Twelve functions existed only on the document page, which is why users kept leaving the queue. Each one now opens on the same screen, one click there and one click back, and the footer stays the same, so approving works from any tab.</p>
+    <p class="cs-p">The folder tab fixes the most dangerous finding. «Hauptdokument» marks the file the data comes from, a click on any file shows it in the viewer, and a label says «Sie sehen die Anlage» when you are looking at the other one. Data and document always match.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/screens/w07-folder-two-files.webp" width="2880" height="1800" alt="Wireframe of the folder tab: two files with the main document marked as the data source, the attachment shown in the viewer with a label saying so, plus location, case file and retention period." loading="lazy" decoding="async"></div>
+    <figcaption>W07 · Folder with two files: which one the data belongs to</figcaption>
+  </figure>
+    <p class="cs-p">Tools that change the document are modes, and every mode looks and ends the same way: the viewer toolbar turns into a dark bar, you act, you press «Fertig». The footer steps wait and say why. Editing pages keeps the original as version 1; a stamp is a separate layer. Both follow GoBD.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame cs-duo"><div><img src="../assets/images/work/envisia/screens/w08-edit-pages.webp" width="2880" height="1800" alt="Wireframe of the edit pages mode: a dark mode bar above page thumbnails with rotate and delete, and greyed footer steps with a note to finish editing first." loading="lazy" decoding="async"></div><div><img src="../assets/images/work/envisia/screens/w15-stamp.webp" width="2880" height="1800" alt="Wireframe of the stamp mode: the same dark mode bar with a stamp picker, and a stamp placed on the invoice as a separate layer." loading="lazy" decoding="async"></div></div>
+    <figcaption>W08 and W15 · Two modes, one pattern: enter, act, «Fertig»</figcaption>
+  </figure>
+    <p class="cs-p">History becomes a tab with field changes as before → after, who and when, also for GoBD audits. Hiding the list collapses it into a strip with the tray and the count, and «‹ 1 von 36 ›» keeps paging without it.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame cs-duo"><div><img src="../assets/images/work/envisia/screens/w09-history.webp" width="2880" height="1800" alt="Wireframe of the history tab: filters for all, changes, process and comments, and field changes listed as before and after with person and time." loading="lazy" decoding="async"></div><div><img src="../assets/images/work/envisia/screens/w10-list-hidden.webp" width="2880" height="1800" alt="Wireframe with the list collapsed into a narrow strip, leaving more width for the panel and a larger document." loading="lazy" decoding="async"></div></div>
+    <figcaption>W09 and W10 · History as a tab, and more room for the document</figcaption>
+  </figure>
+    <p class="cs-p">When a value is unknown, the honest way out of W03 is to hand the document on instead of guessing. «Zur Klärung» opens a small panel above the footer, not a modal, so the document stays in view. Required fields may stay empty for this step.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/screens/w16-clarification.webp" width="2880" height="1800" alt="Wireframe of send for clarification: a small panel above the footer with a recipient, a one-line question and a send button, with the invoice still visible." loading="lazy" decoding="async"></div>
+    <figcaption>W16 · Send for clarification</figcaption>
+  </figure>
+    <p class="cs-p">The large tree on the left becomes the Ablage-Navigator: one button, in the same place on every screen, that opens process trays with counts and escalation, the archive and recently used places. The list gets its width back, and «where am I» is one readable line.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/screens/w06-ablage-navigator.webp" width="2880" height="1800" alt="Wireframe of the tray navigator opened from the tray button: process trays with counts and escalation, the current one ticked, the archive and recently used trays." loading="lazy" decoding="async"></div>
+    <figcaption>W06 · Ablage-Navigator instead of a 270 px tree</figcaption>
+  </figure>
+  </section>
+
+  <section class="cs-block" id="s10" data-toc-target="" aria-labelledby="s10-h">
+    <p class="cs-eyebrow">10 / STACK MODE</p>
+    <h2 class="cs-h" id="s10-h"><span>FOR DOZENS A DAY:</span><span class="cs-h__accent">TAKE THE STACK.</span></h2>
+    <p class="cs-p">Some users process dozens of invoices a day. DATEV and Candis do not allow bulk approval either. They use automatic rules instead, because approving a pile without looking is a real risk. So stack mode keeps one-by-one review and removes everything around it.</p>
+    <p class="cs-p">It follows a paper routine: take the stack, work through it, put each sheet into the next tray. The stack is the current tray with its filter and sort order. A strip replaces the list, progress reads «2 von 36», «Freigeben und weiter» opens the next document, and «Zurückstellen» moves one to the end. Everything else is the same screen. «Suche» pauses the stack, and one click resumes it.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame cs-duo"><div><img src="../assets/images/work/envisia/screens/w12-stack-mode.webp" width="2880" height="1800" alt="Wireframe of stack mode: a mode label in the top bar, a narrow stack strip with progress 2 of 36, the same panel and viewer, and approve and next and postpone buttons in the footer." loading="lazy" decoding="async"></div><div><img src="../assets/images/work/envisia/screens/w13-stack-finished.webp" width="2880" height="1800" alt="Wireframe of a finished stack: a summary of how many documents went into which tray, one postponed document, and a button back to the list." loading="lazy" decoding="async"></div></div>
+    <figcaption>W12 and W13 · Stack mode, and a clear end</figcaption>
+  </figure>
+    <p class="cs-note">The summary shows how many documents went into which tray, and deliberately no time. Counting minutes would feel like control.</p>
+  </section>
+
+  <section class="cs-block" id="s11" data-toc-target="" aria-labelledby="s11-h">
+    <p class="cs-eyebrow">11 / SUCHE</p>
+    <h2 class="cs-h" id="s11-h"><span>SAME WORKSPACE,</span><span class="cs-h__accent">DIFFERENT ENTRY.</span></h2>
+    <p class="cs-p">Suche used to look almost like Aufgaben, with filters that carried over from one to the other and an archive in a separate part of the tree. Now it is the same workspace with a search field. Users learn one screen, not two, and the differences are named.</p>
+    <div class="cs-tablewrap">
+      <table class="cs-table cs-table--wrap">
+        <thead><tr><th scope="col"></th><th scope="col">Aufgaben</th><th scope="col">Suche</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Entry</th><td>A tray</td><td>A search field</td></tr>
+          <tr><th scope="row">Scope</th><td>Process steps waiting for me</td><td>All documents, in process and archived</td></tr>
+          <tr><th scope="row">Sorting</th><td>Urgency</td><td>Date</td></tr>
+          <tr><th scope="row">After a step</th><td>The next document opens</td><td>The document stays open, so the hit list does not jump</td></tr>
+          <tr><th scope="row">Archived documents</th><td>-</td><td>«In Prozess geben» instead of process steps</td></tr>
+          <tr><th scope="row">Everything else</th><td class="is-new" colspan="2">The same: list, panel, viewer, blocks and their order, footer, hints</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/screens/w11-suche.webp" width="2880" height="1800" alt="Wireframe of search: an emphasised search field, rows labelled in process or archive with filter chips above, and an archived invoice open with an approved stamp layer and a put back into process button." loading="lazy" decoding="async"></div>
+    <figcaption>W11 · Suche, with in-process and archived documents</figcaption>
+  </figure>
+    <p class="cs-p">Corrections and credit notes often start from an archived invoice. «In Prozess geben» opens the same tray list as the Ablage-Navigator, so there is nothing new to learn. The archived version stays unchanged, and the process works on a new one. Afterwards the user stays in Suche: putting a document back into a process should not throw them out of their search.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame cs-duo"><div><img src="../assets/images/work/envisia/screens/w17-back-into-process.webp" width="2880" height="1800" alt="Wireframe of putting an archived invoice back into a process: the tray list from the navigator and an optional comment, with a note that the archived version stays unchanged." loading="lazy" decoding="async"></div><div><img src="../assets/images/work/envisia/screens/w19-still-in-suche.webp" width="2880" height="1800" alt="Wireframe after putting it back: a message with undo and go to tray, the row now labelled in process, and the footer showing process steps again while the search stays open." loading="lazy" decoding="async"></div></div>
+    <figcaption>W17 and W19 · Back into a process, still in Suche</figcaption>
+  </figure>
+  </section>
+
+  <section class="cs-block" id="s12" data-toc-target="" aria-labelledby="s12-h">
+    <p class="cs-eyebrow">12 / THE SYSTEM</p>
+    <h2 class="cs-h" id="s12-h"><span>GREY IS STRUCTURE.</span><span class="cs-h__accent">COLOUR CARRIES MEANING.</span></h2>
+    <p class="cs-p">The wireframes are grey on purpose. This phase decided structure and behaviour; visual design comes after the flows are proven. Colour appears only where it means something, and it means the same thing on every screen.</p>
+    <ul class="cs-legend" role="list">
+      <li><i style="background:#9ccc3c"></i>Lime: the primary action</li>
+      <li><i style="background:#f2a33a"></i>Orange: blocks a step</li>
+      <li><i style="background:#d64545"></i>Red: overdue</li>
+      <li><i style="background:#e4e4e0"></i>Grey: structure, or not possible right now</li>
+    </ul>
+    <p class="cs-p">The system here is a system of behaviour. One board holds every state of the toolbar, the hints and the footer, and why each state appears.</p>
+    <ul class="cs-list">
+      <li><strong>Buttons don't disappear.</strong> If something is not possible right now, the button turns grey and its tooltip says why.</li>
+      <li><strong>The footer always has three rows:</strong> status, what happens next, steps. Its state follows the document: a required field is open, a step is blocked, there are unsaved changes, a mode is active.</li>
+      <li><strong>The hint line is orange exactly when the footer says a step is blocked.</strong> Never otherwise.</li>
+      <li><strong>The viewer toolbar depends on two things only:</strong> the document type (PDF or e-invoice) and the mode (pages or stamp).</li>
+      <li><strong>One menu per purpose:</strong> «Aktionen» for the folder, «Weitere» for process steps, the file menu for which file is shown, «Datei» for a single file.</li>
+      <li><strong>Unsaved changes are never lost.</strong> Switching documents keeps them as a draft, and the row says «●&nbsp;Entwurf».</li>
+    </ul>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/boards/w00b-states.webp" width="2880" height="3920" alt="Board of zones and component states: the list, panel and viewer zones, every state of the viewer toolbar for PDF, e-invoice and modes, the hint line states, and footer states for open field, blocked step, unsaved changes, modes, stack, archive and search." loading="lazy" decoding="async"></div>
+    <figcaption>W00b · Zones and component states</figcaption>
+  </figure>
+    <p class="cs-p">Behind the board sit the 12 interaction rules from research. Each one is backed by a documented system or study, so a debate about a button becomes a reference instead of a matter of taste.</p>
+    <ol class="cs-steps">
+      <li><span class="cs-steps__n">01</span><span>One save area per document, status always visible.</span></li>
+      <li><span class="cs-steps__n">02</span><span>Only empty or wrong data blocks a step, never «not saved». The click names the gap and leads to it.</span></li>
+      <li><span class="cs-steps__n">03</span><span>Undo instead of confirmation. A dialog only for deleting and data loss.</span></li>
+      <li><span class="cs-steps__n">04</span><span>A message with an action does not vanish on its own, and «Rückgängig» is repeated in the history.</span></li>
+      <li><span class="cs-steps__n">05</span><span>«Next document» is a visible checkbox, not a split button.</span></li>
+      <li><span class="cs-steps__n">06</span><span>Every shortcut has a visible button, and the key is shown in its tooltip.</span></li>
+      <li><span class="cs-steps__n">07</span><span>Shortcuts use Strg and leave the browser's own keys alone.</span></li>
+      <li><span class="cs-steps__n">08</span><span>Columns scroll separately. The document gets the full height, and the zoom is remembered.</span></li>
+      <li><span class="cs-steps__n">09</span><span>A field and its place on the document point to each other; Enter moves to the next field that needs attention.</span></li>
+      <li><span class="cs-steps__n">10</span><span>Value suggestions form a stable group, and prefilled values are marked.</span></li>
+      <li><span class="cs-steps__n">11</span><span>Every action has a label. Icon-only is allowed for ‹ › and × alone, with a tooltip.</span></li>
+      <li><span class="cs-steps__n">12</span><span>Nothing jumps on its own. Block order is fixed; only open or closed changes. Long German words don't break buttons.</span></li>
+    </ol>
+  </section>
+
+  <section class="cs-block" id="s13" data-toc-target="" aria-labelledby="s13-h">
+    <p class="cs-eyebrow">13 / RESULTS</p>
+    <h2 class="cs-h" id="s13-h"><span>WHAT CHANGES,</span><span class="cs-h__accent">IN NUMBERS.</span></h2>
+    <p class="cs-p">Structure first. These four are counted, not estimated: in the brief, in the recording and in the wireframes at 1440 × 900.</p>
+    <ul class="cs-stats" role="list">
+      <li><span>Places where one document opens</span><strong><i>3</i> → <b>1</b></strong></li>
+      <li><span>Places where «Speichern» sits; now the footer, always visible</span><strong><i>4</i> → <b>1</b></strong></li>
+      <li><span>Block orders, one per container; now one everywhere</span><strong><i>3</i> → <b>1</b></strong></li>
+      <li><span>Visible document height, in a window 28 px lower</span><strong><i>675</i> → <b>808</b><small>px</small></strong></li>
+    </ul>
+    <p class="cs-sub">Six everyday tasks · clicks today and in the new workspace · estimated</p>
+    <div class="cs-tablewrap">
+      <table class="cs-table cs-table--wrap">
+        <thead><tr><th scope="col">Task</th><th scope="col">Today</th><th scope="col">New</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Invoice is complete, pass it on</th><td>~3 clicks, no sign that the step worked</td><td class="is-new">2 clicks, with «Rückgängig»</td></tr>
+          <tr><th scope="row">Same, but a required field is empty</th><td>~6 clicks, 2 scrolls, 2 dead ends</td><td class="is-new">3–4 clicks, no scrolling</td></tr>
+          <tr><th scope="row">25 invoices in a row</th><td>25 × 3–6 clicks</td><td class="is-new">Start + 25 × 1 in stack mode</td></tr>
+          <tr><th scope="row">Contract: open the second file</th><td>6–8 clicks + switch to the document page</td><td class="is-new">2 clicks, same screen</td></tr>
+          <tr><th scope="row">Rotate a page after scanning</th><td>~6 clicks + switch to the document page</td><td class="is-new">3 clicks, same screen</td></tr>
+          <tr><th scope="row">See what needs attention</th><td>Open 3–4 blocks and scroll</td><td class="is-new">0: the hint line on top</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cs-note">The click counts are my estimates from the brief screenshots, the demo recording and the prototype, not measurements with users. Measuring them is the first job of the test.</p>
+    <p class="cs-p">All 11 pain points from the brief are answered on screens. Two of them need a word with development before they can ship: saving and stepping in one call, and the functions that need new backend code.</p>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/boards/brief-1-pain-points.webp" width="2880" height="2180" alt="Table of the 11 pain points from the brief, each with the answer in the new workspace and the wireframes that show it, ending with 11 of 11 answered on screens and 2 points that need development input." loading="lazy" decoding="async"></div>
+    <figcaption>11 pain points, and where each one is solved</figcaption>
+  </figure>
+
+  <figure class="cs-fig">
+    <div class="cs-fig__frame"><img src="../assets/images/work/envisia/boards/brief-2-before-after.webp" width="2880" height="1600" alt="Before and after board: three containers becoming one workspace, the structural numbers, and the six everyday tasks with clicks today and in the new workspace." loading="lazy" decoding="async"></div>
+    <figcaption>Before and after, as presented to the client</figcaption>
+  </figure>
+    <p class="cs-p">What was delivered:</p>
+    <ul class="cs-list">
+      <li><strong>Brief audit</strong> - the brief translated and every pain point checked against the demo instance.</li>
+      <li><strong>Research report</strong> - recording findings, 10 products, 6 design systems, legal limits, 12 interaction rules.</li>
+      <li><strong>Concept</strong> - the idea, three principles, three directions and the decision.</li>
+      <li><strong>Wireframes</strong> - 19 screens and 3 system boards on one canvas, each with a note: where it comes from, what changes compared to today, why, and what you click next.</li>
+      <li><strong>Clickable prototype</strong> - the same flows, for 1440 px and large screens.</li>
+    </ul>
+  </section>
+
+  <section class="cs-block" id="s14" data-toc-target="" aria-labelledby="s14-h">
+    <p class="cs-eyebrow">14 / NEXT STEPS</p>
+    <h2 class="cs-h" id="s14-h"><span>UX PHASE DELIVERED.</span><span class="cs-h__accent">NOW IT MEETS USERS.</span></h2>
+    <p class="cs-p">The UX phase was delivered and presented to the client. What it is, and what it is not yet:</p>
+    <ul class="cs-list">
+      <li><strong>Structure and behaviour, no visual design.</strong> The grey is a decision, not a shortcut: it keeps the discussion on flows and states.</li>
+      <li><strong>Not tested with users yet.</strong> The next step was a 30-minute prototype test with 3–5 users: approve an invoice with a missing field, work through a stack, and put an archived invoice back into a process.</li>
+      <li><strong>Then UI</strong>, in the client's design system or on Tailwind, once the flows hold up.</li>
+    </ul>
+    <p class="cs-p">Some answers have to come from development, so they went to the team as open questions:</p>
+    <ul class="cs-list">
+      <li><strong>Undo window.</strong> Can a process step be undone within about 10 seconds, and can that window pause while the pointer rests on the message?</li>
+      <li><strong>Data source.</strong> Can the system mark which file of a folder the data belongs to?</li>
+      <li><strong>Field positions.</strong> Does text recognition know where a field sits on the page? Direction C depends on it.</li>
+      <li><strong>Checks and steps.</strong> Which checks exist besides duplicates, amounts, partner and missing fields, and which 1-Click steps are used in practice?</li>
+      <li><strong>The badge.</strong> Should «Aufgaben» count every step I can see, or only the documents waiting for me? The wireframes show the second.</li>
+    </ul>
+    <p class="cs-close">The screen should lead. The user should set the pace.</p>
+  </section>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <section class="next-case" aria-labelledby="next-heading">
+    <div class="container next-case__head">
+      <h2 id="next-heading" class="h2" data-i18n="case.next">Next case study</h2>
+    </div>
+    <ol class="cases next-case__list" role="list">
+      <li class="case">
+        <article class="work-card case__frame" data-case="2">
+          <i class="pc pc--tl"></i><i class="pc pc--tr"></i><i class="pc pc--bl"></i><i class="pc pc--br"></i>
+          <div class="case__text">
+            <p class="case__label" data-i18n="work.cases.2.label">02 / Case study</p>
+            <h3 class="case__title" id="next-title-marp">
+              <span data-i18n="work.cases.2.csHeadDim">Marp</span>
+              <span class="dim" data-i18n="work.cases.2.csHeadStrong">B2B revenue analytics</span>
+            </h3>
+            <p class="case__context" data-i18n="work.cases.2.context">Responsive · B2B SaaS · Device handoff</p>
+            <p class="case__outcome" data-i18n="work.cases.2.outcome">A setup assistant that proposes metrics, segments and a first dashboard — then makes every one of them easy to reject. Configuration you edit is faster than configuration you write, and safer than configuration you inherit.</p>
+            <ul class="case__tags" role="list">
+              <li class="tag" data-i18n="work.cases.2.tags.0">Responsive UX</li>
+              <li class="tag" data-i18n="work.cases.2.tags.1">AI in the loop</li>
+              <li class="tag" data-i18n="work.cases.2.tags.2">Design system</li>
+            </ul>
+            <a href="./marp.html" data-page-link class="work-card__link cta-bar" aria-describedby="next-title-marp">
+              <span class="cta-bar__label" data-i18n="work.readCta">Read case study</span>
+              <span class="cta-bar__arrow" aria-hidden="true">
+                <!-- Font Awesome Free 7.3.1, Solid: arrow-right -->
+                <svg class="icon" viewBox="0 0 640 640" aria-hidden="true" focusable="false"><path fill="currentColor" d="M566.6 342.6C579.1 330.1 579.1 309.8 566.6 297.3L406.6 137.3C394.1 124.8 373.8 124.8 361.3 137.3C348.8 149.8 348.8 170.1 361.3 182.6L466.7 288L96 288C78.3 288 64 302.3 64 320C64 337.7 78.3 352 96 352L466.7 352L361.3 457.4C348.8 469.9 348.8 490.2 361.3 502.7C373.8 515.2 394.1 515.2 406.6 502.7L566.6 342.7z"></path></svg>
+              </span>
+            </a>
+          </div>
+          <div class="case__media">
+            <div class="case__shot">
+              <img src="../assets/images/work/marp/card-cover.webp" width="2400" height="1707" alt="Marp on a light blue background: the mobile sign-up screen promising a first dashboard in about 10 minutes, next to the desktop revenue dashboard with a lime Your dashboard is ready card and this month's KPI tiles." loading="lazy" decoding="async">
+            </div>
+          </div>
+        </article>
+      </li>
+    </ol>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <a href="../index.html" data-page-link class="footer__name">Boris<br>Onofrei</a>
+    <nav class="footer__cols" aria-label="Footer">
+      <ul role="list">
+        <li><a href="../index.html#work" data-page-link data-i18n="nav.work">Work</a></li>
+        <li><a href="../index.html#capabilities" data-page-link data-i18n="nav.skills">Skills</a></li>
+        <li><a href="../index.html#about" data-page-link data-i18n="nav.about">About</a></li>
+        <li><a href="../index.html#experience" data-page-link data-i18n="nav.experience">Experience</a></li>
+        <li><a href="../index.html#contact" data-page-link data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <ul role="list">
+        <li><a href="https://www.linkedin.com/in/boris-onofrei" rel="me noopener" target="_blank">LinkedIn</a></li>
+        <li><a href="mailto:boris.onofrei.design@gmail.com">boris.onofrei.design@gmail.com</a></li>
+      </ul>
+      <ul role="list">
+        <li><a href="../impressum.html" data-page-link data-i18n="footer.imprint">Legal notice</a></li>
+        <li><a href="../datenschutz.html" data-page-link data-i18n="footer.privacy">Privacy</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer__bottom">
+    <p data-i18n="footer.copyright">© 2026 Boris Onofrei · Bad Krozingen, Germany</p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js?v=20261202c"></script>
+</body>
+</html>

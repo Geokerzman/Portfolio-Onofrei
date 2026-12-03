@@ -124,6 +124,60 @@ body.page-sub {
 @keyframes sub-rise { from { opacity: 0; transform: translateY(22px); } }
 @keyframes sub-cover { from { opacity: 0; transform: translateY(40px) scale(.97); } }
 
+/* ---------- case blocks added with the envisia case (usable by any case) ---------- */
+/* big numbers: label on top, value at the bottom, like the facts on the home page */
+.page-case .cs-stats {
+  margin-top: 36px; list-style: none; padding: 0; display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px;
+  background: var(--rule); border: 1px solid var(--rule); border-radius: 4px; overflow: hidden;
+}
+.page-case .cs-stats li { background: #fff; padding: 20px 22px 22px; display: flex; flex-direction: column; min-height: 168px; }
+.page-case .cs-stats span { font-size: 14px; line-height: 1.4; color: var(--ink-2); max-width: 28ch; }
+.page-case .cs-stats strong {
+  margin-top: auto; padding-top: 24px; font-family: var(--font); font-weight: 500;
+  font-size: clamp(36px, 3.4vw, 54px); line-height: 1; letter-spacing: -.045em; color: var(--ink);
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.page-case .cs-stats strong i { font-style: normal; color: #868b92; } /* "before" value, large type 3.5:1 */
+.page-case .cs-stats strong b { font-weight: 500; color: var(--blue); }
+.page-case .cs-stats small { font-size: .42em; letter-spacing: -.01em; margin-left: .12em; }
+@media (max-width: 479px) { .page-case .cs-stats { grid-template-columns: 1fr; } .page-case .cs-stats li { min-height: 0; } }
+
+/* cards: principles, directions */
+.page-case .cs-cards {
+  margin-top: 36px; list-style: none; padding: 0; display: grid; gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.page-case .cs-cards li {
+  position: relative; display: flex; flex-direction: column; gap: 10px;
+  padding: 22px 22px 24px; border: 1px solid var(--rule); border-radius: 4px; background: #f7f7f5;
+}
+.page-case .cs-cards li.is-chosen { background: #fff; border-color: var(--blue); box-shadow: inset 0 0 0 1px var(--blue); }
+.page-case .cs-cards__n { font-size: 12px; font-weight: 500; letter-spacing: .08em; color: var(--blue); }
+.page-case .cs-cards h3 { margin: 0; font-family: var(--font); font-size: 22px; font-weight: 500; line-height: 1.15; letter-spacing: -.03em; color: var(--ink); }
+.page-case .cs-cards h3 em { display: block; margin-top: 4px; font-style: normal; font-size: 14px; letter-spacing: 0; color: var(--graphite); }
+.page-case .cs-cards p { margin: 0; font-size: 15px; line-height: 1.5; }
+.page-case .cs-cards__tag {
+  align-self: flex-start; margin-top: auto; padding: 4px 10px; border-radius: 999px;
+  font-size: 12px; font-weight: 500; background: #ececea; color: var(--ink);
+}
+.page-case .cs-cards li.is-chosen .cs-cards__tag { background: var(--blue); color: #fff; }
+
+/* colour meaning legend */
+.page-case .cs-legend { margin-top: 28px; list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 22px; max-width: 72ch; }
+.page-case .cs-legend li { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--ink); }
+.page-case .cs-legend i { width: 28px; height: 18px; border-radius: 3px; flex: none; box-shadow: inset 0 0 0 1px rgba(11, 12, 14, .12); }
+
+/* two screens side by side inside one framed figure; stacks on phones */
+.page-case .cs-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 24px); }
+.page-case .cs-duo > div { position: relative; --zi: 6px; }
+.page-case .cs-fig__frame.cs-duo { --zi: 6px; }
+@media (max-width: 767px) { .page-case .cs-duo { grid-template-columns: 1fr; } }
+
+/* wide comparison tables read better with the row label in ink */
+.page-case .cs-table td.is-new { color: var(--ink); font-weight: 500; }
+.page-case .cs-table--wrap td { vertical-align: top; }
+
 /* ---------- next case: the same framed card as the cases on the home page ---------- */
 .page-case .next-case { background: var(--black); color: #fff; padding: var(--sec) 0 calc(var(--sec) * .7); }
 .page-case .next-case__list { margin-top: clamp(28px, 4vh, 48px); }
